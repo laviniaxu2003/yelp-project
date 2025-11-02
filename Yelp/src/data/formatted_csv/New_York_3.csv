@@ -1,0 +1,101 @@
+id,name,location,price,rating,review_count,display_phone,avg_open_minutes,is_location,is_gender_neutral_restrooms,is_open_to_all,is_wheelchair_accessible,is_display_phone,is_restaurant_reservations
+V6xlMNLFTsxB4W0VVcRK_Q,230 Fifth Rooftop Bar,"230 5th Ave, (corner 27th), New York, NY 10001",3,3.0,4154,(212) 725-4300,-634.29,1,1,1,1,1,0
+pfmAcS-g6SiNG0KlLvrqnA,Beauty & Essex,"146 Essex St, New York City, NY 10002",3,4.0,3831,(212) 614-0146,348.75,1,0,0,1,1,0
+fxGpXRxFUDzlU3Cyszu4uQ,Red Rooster Harlem,"310 Lenox Ave, New York, NY 10027",3,3.5,3735,(212) 792-9001,570.0,1,1,1,1,1,0
+KgpOYAG-r_eDsQXFXt0nnQ,Balthazar,"80 Spring St, New York, NY 10012",3,4.0,3536,(212) 965-1414,942.86,1,0,0,0,1,0
+A_YpTLbAlEqeLVSs9bxbEA,Club A Steakhouse,"240 E 58th St, New York, NY 10022",3,4.5,3279,(212) 688-4190,300.0,1,0,0,0,1,0
+dMhRafXdr765DHe0k-QfaQ,ABC Kitchen,"35 E 18th St, New York, NY 10003",3,4.0,3167,(212) 475-5829,334.29,1,1,0,0,1,0
+QObHX0yR6zd0WfksRDbJTA,Becco,"355 W 46th St, New York, NY 10036",3,3.5,3085,(212) 397-7597,337.5,1,1,1,1,1,0
+ETgJqJHV7BW6pIr9Ox74sA,Amélie,"22 W 8th St, New York, NY 10011",3,4.5,2895,(212) 533-2962,574.29,1,0,0,1,1,0
+TU_BU9HLflYI2xlyqVQdRA,TAO Uptown,"42 E 58th St, New York, NY 10022",3,3.5,2878,(212) 888-2288,595.71,1,0,0,0,1,0
+7VqMGK9uwi0vKqOjdKyIUA,Catch NYC,"21 9th Ave, New York, NY 10014",3,3.5,2731,(212) 392-5978,260.0,1,0,0,1,1,0
+OAqsZMbjv66nOMqlimnYuQ,Uva,"1486 2nd Ave, New York, NY 10075",3,4.0,2716,(212) 472-4552,-377.14,1,1,0,1,1,1
+B55Ocx5RBWxo6AGSucYSIA,Ilili,"236 5th Ave, New York, NY 10001",3,4.0,2685,(212) 683-2929,260.36,1,1,0,1,1,0
+OwV-MtDBC2H08rVcBqP2mA,Pio Pio 8,"604 10th Ave, New York, NY 10036",3,4.0,2552,(212) 459-2929,737.14,1,0,0,0,1,0
+5TX0X8w5ssIACU_pnBEq6g,Tony's Di Napoli,"147 W 43rd St, New York, NY 10036",3,4.0,2518,(212) 221-0100,672.86,1,0,0,0,1,0
+PYcL2z9gHj6-ZTlViT9Nqw,Minetta Tavern,"113 Macdougal St, New York, NY 10012",3,4.0,2417,(212) 475-3850,354.55,1,0,0,0,1,0
+rp8S7scxOkVVeG7dNneMGQ,L'Artusi,"228 W 10th St, New York, NY 10014",3,4.5,2263,(212) 255-5757,272.14,1,1,0,1,1,0
+hRZyaQ80R9s9ztEBDJqiuw,Essex,"124 Rivington St, New York, NY 10002",3,3.5,2228,(212) 533-9616,-60.0,1,0,0,1,1,0
+Wx6lMnEh7dCmX-9PQF1Ifw,Toloache 50,"251 West 50th St, New York, NY 10012",3,4.0,2228,(212) 581-1818,681.43,1,1,0,1,1,0
+raqwXUBlnc0e8c7CYmxEJQ,Scarpetta,"88 Madison Ave, New York, NY 10016",3,4.0,2225,(212) 691-0555,242.31,1,0,0,1,1,0
+s3jou_L_LVYGkNHiuhjlew,Boucherie West Village,"99 7th Ave S, New York, NY 10014",3,4.5,2211,(212) 837-1616,797.14,1,0,0,1,1,0
+DGhWO1sUWydVeR5j5ZZaMw,La Grande Boucherie,"145 W 53rd St, New York, NY 10019",3,4.5,2151,(212) 510-7714,934.29,1,0,0,1,1,0
+Xf6e3HaP0AgMBxY7dEDkOA,99 Favor Taste - New York,"285 Grand St, New York, NY 10002",3,4.0,2122,(646) 682-9162,600.0,1,0,1,1,1,0
+tiSw-6DIm3-mMORyEIOVyg,The Boil,"40-11 30th Ave, Astoria, NY 11103",3,4.0,2052,(347) 935-3015,360.0,1,1,0,1,1,0
+jWuUibgnTGsJibOrr6UUSw,Haidilao Hot Pot Flushing,"138-23 39th Ave, Flushing, NY 11354",3,5.0,2029,(917) 231-8888,-450.0,1,0,1,1,1,0
+XEugUtbw4rRmGr9S1XA-aQ,Alta,"64 W 10th St, New York, NY 10011",3,4.0,2012,(212) 505-7777,234.0,1,0,0,0,1,1
+_DcfYjnGffQI3iP1Be0kdA,Ladurée Madison,"864 Madison Ave, New York, NY 10021",3,4.5,2005,(646) 558-3157,600.0,1,0,1,1,1,0
+3LRZQolTdyps07RSoaIXpA,Poco - NYC,"33 Avenue B, New York, NY 10009",3,3.5,1949,(212) 228-4461,96.0,1,1,0,0,1,0
+hfMtSdxRsC3JQP3yrm6nag,Claw Daddy's,"185 Orchard St, New York, NY 10002",3,4.0,1924,(646) 590-6816,334.29,1,1,0,1,1,0
+aiRctIzCj9J3UqBHd-Z3HQ,Please Don't Tell,"113 St Marks Pl, New York, NY 10009",3,4.0,1910,(212) 614-0386,-874.29,1,1,0,0,1,0
+aSFBv64GBpMOFPqIleeQFQ,Lure Fishbar,"142 Mercer St, New York, NY 10012",3,4.0,1889,(212) 431-7676,694.29,1,0,0,1,1,0
+HhY7QDRu7EwXTDY4WT1wSA,SERRA by Birreria at Eataly Flatiron,"200 5th Ave, Fl 14, New York, NY 10010",3,3.0,1881,(212) 937-8910,578.57,1,0,1,1,1,0
+hKdvsbuQRtjajWYwjaoOQw,Tavern on the Green,"67 Central Park W, New York, NY 10023",3,3.5,1859,(212) 877-8684,321.43,1,1,1,1,1,0
+nxTEuWKzkK1tCF4LrhFSUQ,Pig and Khao,"68 Clinton St, New York, NY 10002",3,4.0,1858,(212) 920-4485,280.0,1,1,1,0,1,0
+PSnNzN1rrIGM5Oj8Yu20Ew,Grand Central Oyster Bar & Restaurant,"89 E 42nd St, Lower Level, New York, NY 10017",3,3.0,1841,(212) 490-6650,600.0,1,0,1,1,1,0
+_WsfOuvObbp1tH4cBE-jNw,Chart House,"1700 Harbor Blvd, Weehawken, NJ 07086",3,4.0,1818,(201) 348-6628,424.29,1,0,0,0,1,0
+pk89jzL1RsE9U0thf_z6tw,Locanda Verde,"377 Greenwich St, New York, NY 10013",3,4.0,1817,(212) 925-3797,301.58,1,0,0,0,1,0
+TmEPtynTP1qoTqwUbGKyGw,Ladurée,"398 W Broadway, New York, NY 10012",3,3.5,1794,(646) 392-7868,617.14,1,1,1,1,1,0
+bB8dHfAEJrF5tNcHr0yJjA,Gyu-Kaku Japanese BBQ,"34 Cooper Sq, New York, NY 10003",3,4.0,1793,(212) 475-2989,677.14,1,0,0,0,1,0
+t_UObgQX6M_ZRn3tk2cXYQ,Let's Meat,"307 5th Ave, New York, NY 10016",3,4.0,1734,(212) 889-0089,282.86,1,1,1,1,1,1
+yZJbealagfujEkgesAl2hA,Lupa,"170 Thompson St, New York, NY 10012",3,4.0,1723,(212) 982-5089,565.71,1,1,0,0,1,0
+FiRB9Ek3Xo9JHwXgBYITYg,La Sirene,"558 Broome St, New York, NY 10013",3,4.5,1701,(212) 925-3061,398.57,1,1,0,0,1,0
+ryng69yOCoveA68KE6jl-Q,STK Steakhouse Midtown,"1114 Avenue Of The Americas, New York, NY 10036",3,3.5,1687,(646) 624-2455,762.86,1,0,0,0,1,0
+KaBw8UEm8uZTV6YLsshYrQ,Pocha 32,"15 W 32nd St, Fl 2, New York, NY 10001",3,3.5,1682,(212) 279-1876,-882.86,1,0,0,0,1,0
+pBIvJHn65iqlUh1L2tN-qg,TAO Downtown Restaurant,"92 9th Ave, New York City, NY 10011",3,3.5,1676,(212) 888-2724,340.0,1,0,0,0,1,0
+StpOKezaW-AyN2xA1EJKvw,Victor's Cafe,"236 W 52nd St, New York, NY 10019",3,4.0,1645,(212) 586-7714,360.0,1,0,1,1,1,0
+H1QphdrrsaB472y9HXi2Ow,Death & Co,"433 E 6th St, New York, NY 10009",3,4.0,1623,(212) 388-0882,-1002.86,1,1,1,0,1,0
+DOSNJk1qfKITbox4defOBw,Carlo's Bakery,"95 Washington St, Hoboken, NJ 07030",3,3.0,1593,(201) 659-3671,771.43,1,0,0,0,1,0
+SjG7CnTIuUBIo9T4BThkGQ,Employees Only,"510 Hudson St, New York, NY 10014",3,4.0,1592,(212) 242-3021,-840.0,1,1,1,0,1,0
+J4pAppaiXwCkbLOGc4wHww,Raines Law Room,"48 W 17th St, New York, NY 10011",3,4.5,1575,,-917.14,1,1,1,0,1,0
+xemN4tP9RlK5c-yUT-M71Q,Mamasita Bar & Grill,"818 10th Ave, New York, NY 10019",3,4.0,1534,(212) 315-9444,707.14,1,1,0,1,1,0
+BPZfuPvSxCfoppU4lPFm0Q,DOMODOMO - New York,"140 W Houston St, New York, NY 10012",3,4.0,1533,(646) 707-0301,261.43,1,1,0,0,1,0
+x9ADy3a--S_6Oqn_1KLipA,Kang Ho Dong Baekjeong,"1 E 32nd St, New York, NY 10016",3,4.0,1529,(212) 966-9839,282.86,1,1,0,1,1,0
+P3NfoMjBy_o2BTNNZ-5okg,Apotheke,"9 Doyers St, New York, NY 10013",3,3.5,1517,(212) 406-0400,-801.43,1,1,0,1,1,0
+6lUsFj0KCao678o9L7QwUw,Hatsuhana,"17 E 48th St, New York, NY 10017",3,4.0,1500,(212) 355-3345,187.5,1,0,0,0,1,0
+ryvBsB9FrBBZDak87iGS1w,Sea Fire Grill,"158 E 48th St, New York, NY 10017",3,4.5,1480,(212) 935-3785,645.0,1,1,1,1,1,0
+mnj9O1tbCKiAN5zWMe5v8w,Picnic Garden,"154-05 Northern Blvd, Flushing, NY 11354",3,3.5,1462,(718) 358-5959,355.71,1,0,0,0,1,0
+jt_mFVGnAcPx27vIz4o29A,Fig & Olive,"420 W 13th St, New York, NY 10014",3,3.5,1460,(212) 924-1200,587.14,1,1,1,1,1,0
+pSq53dIANeyXjPDEDglkUA,The Loeb Boathouse Central Park,"E 72nd St And Park Dr N, New York, NY 10021",3,3.5,1459,(212) 517-2233,375.0,1,0,1,1,1,0
+zEIt0xaPM9DIS-pc118O6A,Hometown Hotpot & BBQ,"194 Grand St, New York, NY 10013",3,4.0,1454,(212) 219-8833,621.43,1,0,0,0,1,0
+1SaKutXcH38X0KvayyDHUA,Barbounia,"250 Park Ave S, New York, NY 10003",3,3.5,1444,(212) 995-0242,323.57,1,1,0,1,1,0
+yi6jIxzHo-nbAOG4KWuqcw,Maialino,"30 E 30th St, The Redbury New York, New York, NY 10016",3,4.0,1419,(212) 777-2410,321.43,1,0,0,1,1,0
+toQw2i2Ffowie28LnZCfSQ,Waterzooi Belgian Bistro & Oyster Bar,"850 Franklin Ave, Garden City, NY 11530",3,4.0,1413,(516) 877-2177,600.0,1,0,0,0,1,0
+CfWe636m2CAUg4FAdl_zVQ,Ricardo Steak House,"2145 2nd Ave, New York, NY 10029",3,4.0,1411,(212) 289-5895,745.71,1,1,0,1,1,0
+6TIkBQs6D8IZ0uwpn7c_Pw,Beetle House,"308 E 6th St, New York, NY 10003",3,3.5,1406,(646) 510-4786,-510.0,1,1,0,0,1,1
+aBcQo4Xy-Lcf3JfVcn94XA,Mizumi,"231-10 Northern Blvd, Douglaston, NY 11362",3,3.5,1390,(718) 229-8686,229.29,1,0,1,1,1,0
+8PhwiTru5teSaZ8C6hrIww,Casa Mono,"52 Irving Pl, New York, NY 10003",3,4.0,1385,(212) 253-2773,720.0,1,1,1,0,1,0
+8XHbZIKDQbXhyKIGiukVeQ,Boucherie Union Square,"225 Park Ave S, New York, NY 10003",3,4.5,1372,(212) 353-0200,797.14,1,0,0,1,1,0
+qIOAlXCCYrwN0VxEEH-Tmw,Boqueria Flatiron,"53 W 19th St, New York, NY 10011",3,4.0,1370,(212) 255-4160,630.0,1,1,1,1,1,0
+xWUL-j6TQyKQHIfOtetu-Q,HanGawi,"12 E 32nd St, New York, NY 10016",3,4.0,1363,(212) 213-0077,347.14,1,0,0,1,1,0
+kmcgUxWhwlbmC-FAMTEF2g,Cafe d’Alsace,"1703 2nd Ave, New York, NY 10128",3,4.0,1349,(212) 722-5133,285.0,1,1,0,0,1,0
+FQgIJTmrP7a5JANyTUMFkw,Negril Village,"70 W 3rd St, New York, NY 10012",3,3.5,1348,(212) 477-2804,432.0,1,0,0,0,1,0
+P_UREWCQxEYVbBa-KW_Wew,EN Japanese Brasserie,"435 Hudson St, New York, NY 10014",3,4.0,1347,(212) 647-9196,290.0,1,1,0,1,1,0
+dc3hkLkAqCSxDWQzrx-g9A,Quality Italian,"57 W 57th St, New York, NY 10019",3,4.0,1343,(212) 390-1111,280.71,1,0,1,1,1,0
+lXGCo-K7eftxRT_6E59-Iw,Union Square Cafe,"101 E 19th St, New York, NY 10003",3,4.0,1342,(212) 243-4020,270.0,1,1,1,1,1,0
+dz88dkY9JaoXe2sF8MSjVQ,Benihana - New York,"47 W 56th St, New York, NY 10019",3,2.5,1342,(212) 581-0930,737.14,1,0,0,0,1,0
+Xd_l7jtUAZZAAvK8-mI2Jw,The Smith,"1150 Broadway, New York, NY 10010",3,4.0,1313,(212) 685-4500,882.86,1,1,1,1,1,0
+g3jNtkQZVZrrC823oBxdtg,Lafayette Grand Café & Bakery,"380 Lafayette St, New York, NY 10003",3,3.5,1312,(212) 533-3000,263.68,1,0,0,0,1,0
+TmnKwcIM8zABSnCTetxzAw,The Dutch,"131 Sullivan St, New York, NY 10012",3,3.5,1311,(212) 677-6200,265.71,1,1,0,0,1,0
+hgsodKhYFrzhZX5-DLc8QA,Son Cubano Restaurant On The Hudson,"40-4 Riverwalk Pl, West New York, NJ 07093",3,3.0,1307,(201) 399-2020,-85.71,1,0,0,1,1,0
+dtk1Cstz5MHr-B1AOM_nXA,Gyu-Kaku Japanese BBQ,"805 3rd Ave, 2nd Flr, New York, NY 10022",3,4.0,1294,(212) 702-8816,677.14,1,0,0,0,1,0
+uuDvk4EsRUkeTj4jVKJOpw,Rue 57,"60 W 57th St, New York, NY 10019",3,3.5,1281,(212) 307-5656,621.43,1,0,0,1,1,0
+KCBfW6sWl9Gx-LvMff08jg,Osteria Morini,"218 Lafayette St, New York, NY 10012",3,4.0,1278,(212) 965-8777,411.43,1,1,1,1,1,0
+DiHm4iIAQhqMKfjsrBPvZw,Socarrat Paella Bar - Chelsea,"259 W 19th St, New York, NY 10011",3,4.0,1276,(212) 462-1000,445.71,1,1,1,1,1,0
+oYIdKuDLo54U4lN72NqWkg,The Standard Grill,"848 Washington St, New York, NY 10014",3,3.5,1275,(212) 645-4100,788.57,1,1,0,0,1,0
+0iCISI2oP9bkS54hy68Xsw,Rolfs,"281 3rd Ave, New York, NY 10010",3,2.5,1273,(212) 477-4750,600.0,1,0,0,0,1,0
+JyXn_GCGM2DsNYIzgzQrDw,Da Gennaro,"129 Mulberry St, New York, NY 10013",3,4.0,1257,(212) 431-3934,445.71,1,1,0,1,1,0
+FON3TceJNsTC0I0mzBwOKg,Fig & Olive,"10 E 52nd St, New York, NY 10022",3,3.5,1249,(212) 319-2002,664.29,1,1,1,1,1,0
+xEDD2ScBU3jHhWxlMC7dkQ,Nougatine at Jean-Georges,"1 Central Park W, New York, NY 10023",3,4.0,1237,(212) 299-3900,215.0,1,1,0,0,1,0
+O4rYM6YBj90W2u7RhG3Mvg,Maison Premiere,"298 Bedford Ave, Brooklyn, NY 11249",3,4.0,1235,(347) 889-5710,-728.57,1,1,0,0,1,0
+YtXl15Nv7TZvV3yIqbZc8A,Burger & Lobster - Bryant Park,"132 W 43rd St, New York, NY 10036",3,4.0,1227,(917) 565-9044,672.86,1,1,0,1,1,0
+hJrZIHNRVUuC_PXAORxj9g,Favela Cubana,"543 LaGuardia Pl, New York, NY 10012",3,4.0,1226,(212) 777-6500,625.71,1,1,1,1,1,0
+7xV4gzrgaOgQYtPC3FBZig,Pylos,"128 E 7th St, New York, NY 10009",3,4.5,1215,(212) 473-0220,127.5,1,1,0,0,1,0
+YRfDdBgWS4T80oJfKmVThA,Chocolat Restaurant & Bar,"2223 Frederick Douglass Blvd, New York, NY 10026",3,3.0,1207,(212) 222-4545,737.14,1,1,1,1,1,0
+xkvv0n7jbl4Ra3Vm_jfxaA,Upland,"345 Park Ave S, New York, NY 10010",3,4.0,1188,(212) 686-1006,272.14,1,1,0,0,1,0
+jYhbUh1TV7SCfPxjIhVpcg,Baar Baar,"13 E 1st St, New York, NY 10003",3,4.0,1187,(212) 228-1200,348.75,1,1,0,1,1,1
+wEb_fHmbMuzT1of_E9LT2g,Refinery Rooftop,"63 W 38th St, New York, NY 10018",3,3.5,1181,(646) 663-5951,681.43,1,1,0,0,1,0
+ME0627wYk0ikhX2yf1fN7w,HAVEN Riverfront Restaurant and Bar,"2 Main St, Ste G, Edgewater, NJ 07020",3,4.0,1180,(201) 943-1900,595.71,1,0,0,0,1,0
+nCH7SR7qXu0asO1GU3iqHw,The Press Lounge,"653 11th Ave, Fl 16, New York, NY 10036",3,4.0,1172,(212) 757-2224,-728.57,1,1,1,1,1,0
+LXdblKc5g1Dp17xiV-Am1w,Trattoria Dell'Arte,"900 7th Ave, New York, NY 10019",3,4.0,1167,(212) 245-9800,642.86,1,0,0,0,1,0
+AAn6IuGkuEQGnYTNx2tAJA,McLoone's Boathouse,"9 Cherry Ln, West Orange, NJ 07052",3,2.5,1160,(862) 252-7108,630.0,1,0,0,0,1,0

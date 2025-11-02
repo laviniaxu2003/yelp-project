@@ -1,0 +1,17 @@
+site_name: Yelp Docs
+
+theme:
+  name: 'material'
+  palette:
+    primary: 'deep-purple'
+
+plugins:
+  - search
+  - mkdocstrings
+
+# mkdocstrings:
+#   modules:
+  # defective, needs work
+    # - makedataset.py
+
+  # template_dir: 'docs/_templates'

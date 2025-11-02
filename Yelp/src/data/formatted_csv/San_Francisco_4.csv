@@ -1,0 +1,94 @@
+id,name,location,price,rating,review_count,display_phone,avg_open_minutes,is_location,is_gender_neutral_restrooms,is_open_to_all,is_wheelchair_accessible,is_display_phone,is_restaurant_reservations
+WavvLdfdP6g8aZTtbBQHTw,Gary Danko,"800 N Point St, San Francisco, CA 94109",4,4.5,5840,(415) 749-2060,300.0,1,1,0,1,1,0
+ciEDsTWhajcdL3KuJqBRlw,Espetus Churrascaria,"1686 Market St, San Francisco, CA 94102",4,4.0,3761,(415) 552-8792,272.31,1,1,1,1,1,1
+Tttm1r5Dw1sRMCfc3EQWPw,Boulevard,"1 Mission St, San Francisco, CA 94105",4,4.0,2792,(415) 543-6084,270.0,1,0,0,1,1,0
+2DihFta_jZB8aAiL_zjp9A,EPIC Steak,"369 The Embarcadero, San Francisco, CA 94105",4,3.5,2666,(415) 369-9955,424.29,1,0,0,0,1,0
+ZfMLpV7p3EvRv3Idpx89sQ,Spruce,"3640 Sacramento St, San Francisco, CA 94118",4,4.0,2202,(415) 931-5100,638.57,1,0,0,1,1,0
+FqYg7BcsryLFiUTknxpQpw,Harris' Restaurant,"2100 Van Ness Ave, San Francisco, CA 94109",4,4.0,2061,(415) 673-1888,260.0,1,0,1,1,1,0
+uEucSd4jwY_zb10AcEye_g,SPQR,"1911 Fillmore St, San Francisco, CA 94115",4,3.5,2054,(415) 771-7779,240.0,1,1,0,1,1,0
+IRD_9JUjR-06zztisuTdAA,Akiko's Restaurant,"430 Folsom St, San Francisco, CA 94105",4,4.0,1989,(415) 397-3218,153.33,1,1,0,1,1,0
+PzPPcGVg5O4UuW5cTopJhA,BIX,"56 Gold St, San Francisco, CA 94133",4,4.0,1965,(415) 433-6300,364.29,1,0,0,1,1,0
+PLx_VnZyFmxTS1zNTaDJxA,Alexander's Steakhouse,"448 Brannan St, San Francisco, CA 94107",4,4.0,1908,(415) 495-1111,210.0,1,0,0,1,1,0
+GzaXtAtEnfwoxDVXK3NLuw,Fogo de Chão Brazilian Steakhouse,"201 S 3rd St, Ste 100, San Francisco, CA 94103",4,4.0,1656,(415) 427-0004,305.0,1,0,0,1,1,0
+qKVwVCJ_5D0iOxJYE9wSJw,Roka Akor - San Francisco,"801 Montgomery St, San Francisco, CA 94133",4,4.0,1569,(415) 362-8887,252.86,1,1,0,1,1,0
+zFxD8QinHt69Bs7M2mgB-Q,Quince,"470 Pacific Ave, San Francisco, CA 94133",4,4.0,1565,(415) 775-8500,180.0,1,1,1,1,1,0
+ITFRPmzOeEp6dY3Dufh8vw,Morton's The Steakhouse,"400 Post St, San Francisco, CA 94102",4,3.5,1417,(415) 986-5830,291.43,1,0,0,0,1,0
+9yM20-7fj4LMrOO30nqkBw,L’Ardoise Bistro,"151 Noe St, San Francisco, CA 94114",4,4.5,1397,(415) 437-2600,294.0,1,1,0,0,1,0
+6Wzy5p_0lLajjMhDIs0i1g,Mourad Restaurant,"140 New Montgomery St, Ste 1, San Francisco, CA 94105",4,4.0,1284,(415) 660-2500,300.0,1,1,0,1,1,0
+BRz0ocqDzNlGS-AG1IpXtA,PABU Izakaya,"101 California St, San Francisco, CA 94111",4,4.0,1240,(415) 535-0184,300.0,1,0,0,1,1,0
+mDM7-ho67ePJXd5TodtCOg,Acquerello,"1722 Sacramento St, San Francisco, CA 94109",4,4.5,1229,(415) 567-5432,252.0,1,0,0,0,1,0
+q2EbLD93gEO5uXXx7Pk3bw,Benu,"22 Hawthorne St, San Francisco, CA 94105",4,4.5,1177,(415) 685-4860,180.0,1,0,0,0,1,0
+U0GqpXzcIDlad7vQHbB63Q,KUSAKABE,"584 Washington St, San Francisco, CA 94111",4,4.5,1030,(415) 757-0155,240.0,1,1,0,1,1,0
+CS0pUlk25RV2-vhKFFbxqA,The Progress,"1525 Fillmore St, San Francisco, CA 94115",4,4.0,1015,(415) 673-1294,270.0,1,1,1,0,1,0
+p22TPx1EFZcuEzl2qhuzGA,Mister Jiu's,"28 Waverly Pl, San Francisco, CA 94108",4,3.5,959,(415) 857-9688,300.0,1,0,0,1,1,0
+9-TPmOn6AbW2fLMiugQCiA,Osso Steakhouse,"1177 California St, San Francisco, CA 94108",4,4.0,892,(415) 771-6776,248.57,1,0,1,1,1,0
+c3khi7kxBaA2ATUuMjtMZA,Atelier Crenn,"3127 Fillmore St, San Francisco, CA 94123",4,4.5,841,(415) 440-0460,246.0,1,1,0,0,1,0
+FDi2dELjM0T_Es8Ka-C6gQ,Luce,"888 Howard St, San Francisco, CA 94103",4,4.0,792,(415) 616-6566,255.0,1,0,1,1,1,0
+GoIbbBYDyr8W46YmxJct-g,Sons & Daughters,"708 Bush St, San Francisco, CA 94108",4,4.0,764,(415) 994-7933,180.0,1,1,0,0,1,0
+uBaXDGwJPUkOSLWxS2vZ9Q,Lazy Bear,"3416 19th St, San Francisco, CA 94110",4,4.5,760,(415) 874-9921,360.0,1,1,1,1,1,0
+bE_1J-17ut6t6bvNhkkxSw,Wako Japanese Restaurant,"211 Clement St, San Francisco, CA 94118",4,4.5,757,(415) 682-4875,285.0,1,1,0,0,1,0
+iU-XQ4dhII3WF1UKR4XrNQ,Campton Place,"340 Stockton St, San Francisco, CA 94108",4,4.0,742,(415) 955-5555,192.86,1,0,0,0,1,0
+yD9-WrXijc_grVmi_zkCfQ,Hinata,"810 Van Ness Ave, San Francisco, CA 94109",4,4.5,698,(415) 829-8291,270.0,1,1,0,1,1,0
+JJnkXwf96vh1Uu7XZWZZAg,Cafe Jacqueline,"1454 Grant Ave, San Francisco, CA 94133",4,4.0,686,(415) 981-5565,270.0,1,1,0,0,1,0
+cem1stH61i39W57xQqvERQ,Mastro's Steakhouse,"399 Geary St, San Francisco, CA 94102",4,3.5,666,(415) 363-9539,257.14,1,0,0,0,1,0
+WpcWACqlAodx5dbe5GJWZA,Omakase,"665 Townsend St, San Francisco, CA 94103",4,4.5,621,(415) 865-0633,300.0,1,1,0,1,1,0
+XGHTrreDK35ciuA8R6naNQ,Saison,"178 Townsend St, San Francisco, CA 94107",4,4.0,614,(415) 828-7990,240.0,1,1,0,0,1,0
+RYQBuRLmBs1K1zTOAHPoQQ,Niku Steakhouse,"61 Division St, San Francisco, CA 94103",4,4.5,559,(415) 829-7817,257.14,1,1,0,1,1,0
+_CY0LgS5OOBhImGNeWwHWg,Robin,"620 Gough St, San Francisco, CA 94102",4,4.0,509,(415) 448-7372,270.0,1,1,1,1,1,0
+3MRyd2-Zx9smDLXWPAL3kw,Sushi Hon,"2598 Harrison St, San Francisco, CA 94110",4,4.5,491,(415) 525-4527,300.0,1,1,1,1,1,1
+OcRSAkpOhnWHjV7X0FoM5Q,jū-ni,"1335 Fulton St, Ste 101, San Francisco, CA 94117",4,4.5,490,(415) 655-9924,270.0,1,1,1,1,1,0
+gNK0I5bJo8Rw-yB8FmvQBA,Angler,"132 The Embarcadero, San Francisco, CA 94105",4,4.0,485,(415) 872-9442,212.5,1,1,1,1,1,0
+IEcPu1HtVJfmPrRSGVMXiQ,3rd Cousin,"919 Cortland Ave, San Francisco, CA 94110",4,4.0,418,(415) 814-3709,252.0,1,1,1,1,1,0
+ep1p6on0FScEKfYSsdftng,Empress by Boon,"838 Grant Ave, San Francisco, CA 94108",4,4.0,415,(415) 757-0728,300.0,1,1,0,0,1,0
+XVPiXV_TPivnr9szB5kc-A,Birdsong,"1085 Mission St, San Francisco, CA 94103",4,4.5,384,(415) 369-9161,240.0,1,1,0,1,1,0
+k8UnUjLkikZSdJ8NYWl6zA,Maruya,"2931 16th St, San Francisco, CA 94103",4,4.0,383,(415) 503-0702,114.0,1,0,1,0,1,0
+9S6GK2In2b1tuJ7xoC84pA,Californios,"355 11th St, San Francisco, CA 94103",4,4.5,373,(415) 757-0994,300.0,1,1,0,1,1,0
+kvFI8S8XuE0793DBR0wSbg,San Ho Won,"2170 Bryant St, San Francisco, CA 94110",4,4.5,373,(415) 868-4479,282.0,1,1,1,1,1,0
+s6qUvb3LGcQtS38AG2i74Q,Turntable at Lord Stanley,"2065 Polk St, San Francisco, CA 94109",4,4.0,357,(415) 518-2624,270.0,1,1,0,1,1,0
+JoU4A0wItwpBr1s-pyiCxg,Sorrel ,"3228 Sacramento St, San Francisco, CA 94115",4,4.0,324,(415) 525-3765,240.0,1,1,0,1,1,0
+md19wETpeFhjh4MkFi029A,Oma San Francisco Station,"1737 Post St, Ste 337, San Francisco, CA 94115",4,4.5,282,,255.0,1,0,0,0,1,0
+Ef6W1bNPINIc1sELv-FAnQ,Marlena Restaurant,"300 Precita Ave, San Francisco, CA 94110",4,4.5,272,(415) 400-5997,274.29,1,1,1,1,1,0
+ZNj4xwodItEfFofNYxMEhw,The Shota,"115 Sansome St, San Francisco, CA 94104",4,5.0,265,(628) 224-2074,210.0,1,0,0,1,1,0
+N2kNTSbEUkJbgME8dfhGOw,Miller & Lux,"700 Terry A Francois Blvd, San Francisco, CA 94158",4,4.0,235,(415) 872-6699,274.29,1,1,0,1,1,0
+GnxzYamcJRd5NG94wGxdcw,Parallel 37,"600 Stockton St, The Ritz-Carlton, San Francisco, San Francisco, CA 94108",4,4.0,231,(415) 773-6168,240.0,1,0,1,1,1,0
+2HkCgE_-ZzJS6k5Gb4LKHw,Sushi Shio,"206 Valencia St, San Francisco, CA 94103",4,4.0,201,(415) 529-1030,214.29,1,1,1,1,1,0
+xalJwUiV9oMDCHCc6kZhqg,SSAL,"2226 Polk St, San Francisco, CA 94109",4,4.5,198,,570.0,1,1,1,1,1,0
+Nhdz8ztI0SQkdcW7C38VGA,Nightbird,"330 Gough St, San Francisco, CA 94102",4,4.0,193,(415) 829-7565,300.0,1,1,0,1,1,0
+2FOv-XAZ2sMIlrE5xJc1Hw,Eight Tables by George Chen,"8 Kenneth Rexroth Pl, San Francisco, CA 94133",4,4.5,189,(415) 788-8788,210.0,1,1,1,1,1,0
+y6hiTZnMSoH6UnvWCCbI4w,O' by Claude Le Tohic,"165 O'Farrell St, San Francisco, CA 94102",4,4.5,183,(415) 814-8888,180.0,1,1,0,1,1,0
+zWpV3kVw1CO9Fb3JroQpqw,An Japanese Restaurant,"22 Peace Plz, Ste 510, San Francisco, CA 94115",4,4.5,181,(415) 250-7276,240.0,1,0,0,0,1,0
+sIQrmyQiydU2UkByK3IeBA,Handroll Project,"598 Guerrero St, San Francisco, CA 94110",4,4.0,163,,300.0,1,1,0,1,1,0
+auXdl2WBTohNUH2_37Jyag,Avery Restaurant,"1552 Fillmore St, San Francisco, CA 94115",4,4.0,158,(415) 817-1187,270.0,1,1,0,1,1,0
+8oVK6iM82dBTFLb10LYkBg,Doma,"433 Precita Ave, San Francisco, CA 94110",4,4.5,156,(415) 648-4417,240.0,1,1,0,1,1,0
+BnZYqj66esOPiSbqeJb7zA,Jai Yun,"606 Broadway, San Francisco, CA 94133",4,3.5,137,(415) 981-7438,300.0,1,0,0,0,1,0
+xlrbrMiIgSv0RBjI5g4mYw,Chisai Sushi Club,"3369 Mission St, San Francisco, CA 94110",4,4.5,134,,252.86,1,0,0,0,1,0
+OC53zpcrjXVa7_9SAgLEPg,Anomaly SF,"2600 Sutter St, San Francisco, CA 94115",4,4.5,128,(415) 510-9468,300.0,1,0,0,1,1,0
+fchN6rNVAb1-OqxLMcdrvA,Ichido,"50 Apparel Way, San Francisco, CA 94124",4,5.0,127,,120.0,1,1,0,1,1,0
+BswKTdnuqpGB0tzE_0Ob1g,Park Plaza Fine Foods,"111 Cambon Dr, San Francisco, CA 94132",4,3.0,117,(415) 587-7075,810.0,1,0,0,0,1,0
+V-OBRVrit2nwMD4Bgktt1w,Sushi Hakko,"2184 Union St, San Francisco, CA 94123",4,4.5,108,(415) 814-2886,360.0,1,0,0,1,1,0
+1P8K-4e333xzfb8rBEkUog,Bar Crenn,"3131 Fillmore St, San Francisco, CA 94123",4,4.0,106,(415) 440-0460,414.0,1,1,0,1,1,0
+LysKaLPCFOdsUnlJC48Trg,Gozu,"201 Spear St, Ste 120, San Francisco, CA 94105",4,4.5,105,(415) 523-9745,270.0,1,1,0,1,1,0
+jefsqzA1dIlsszG9Y6xwMQ,Hina Yakitori,"808 Divisadero St, San Francisco, CA 94117",4,4.5,105,(415) 817-1944,270.0,1,0,1,1,1,0
+iae4_DggOHwwtrMx8waqhg,Nisei,"2316 Polk St, San Francisco, CA 94109",4,4.5,86,(415) 827-6898,240.0,1,1,1,1,1,0
+CtHQpLG3nsxei_kBPsj3lQ,Hilda and Jesse,"701 Union St, San Francisco, CA 94133",4,3.5,85,(415) 872-7023,246.0,1,0,0,0,1,0
+JFgEWw7Jfr89M5WmqzVXGA,Merchant Roots,"1365 Fillmore St, San Francisco, CA 94115",4,4.5,78,(530) 574-7365,240.0,1,1,1,1,1,0
+sJrlDmxVymCJ6AMS1GzBrg,Ken,"252 Divisadero St, San Francisco, CA 94117",4,5.0,73,(628) 867-7113,150.0,1,0,0,0,1,0
+Q5Duqgemx-8C5c871RS5oA,Sushi Sato,"1122 Post St, San Francisco, CA 94109",4,4.0,66,(415) 851-8830,360.0,1,1,1,1,1,0
+30ZNWGlvkrMxXn2fXUDSug,Ox & Tiger,"552 Jones St, San Francisco, CA 94102",4,5.0,64,(415) 992-3827,270.0,1,0,1,0,1,0
+olHsr-uo5BxaMhg9cva7mA,Sato Omakase,"1122 Post St, San Francisco, CA 94109",4,5.0,62,(415) 851-8830,300.0,1,0,0,0,1,0
+ATj-8RmOJln9UnCEuraEzw,Noodle in a Haystack,"4601 Geary Blvd, San Francisco, CA 94118",4,5.0,62,,0.0,1,1,0,0,1,0
+yC8A4snWDS15vZSDHcYB8g,Le Fantastique,"22 Franklin St, San Francisco, CA 94102",4,4.0,61,(415) 432-7888,240.0,1,1,0,1,1,0
+xXqkC4OEiCcwvketTvFULQ,Club Mari's,"1581 Webster St, San Francisco, CA 94115",4,4.0,40,(415) 673-5636,420.0,1,0,0,0,1,0
+xU4jR4PjVhWTk-WEulfnRg,The Vault Steakhouse,"555 California St, San Francisco, CA 94104",4,4.0,39,(415) 508-4675,300.0,1,1,1,1,1,0
+GQxcS_HE92GEMsGVEI56gQ,Osito,"2875 18th St, San Francisco, CA 94110",4,4.5,33,,330.0,1,0,0,0,1,0
+e-ngfWPYUe58iPeAMH6KqA,Chika & Sake,"1700 Laguna St, San Francisco, CA 94115",4,5.0,27,(415) 658-7388,240.0,1,0,0,0,1,0
+f6kq6Hp7qf-0ruUpGX7GHg,EatWith,"San Francisco, CA 94103",4,4.5,26,,360.0,1,0,0,0,1,0
+9ht48XpxXki1Io169oaiPg,Akari Japanese Bistro,"1155 Folsom St, San Francisco, CA 94103",4,5.0,23,(415) 815-2407,207.0,1,0,0,0,1,0
+FrZouKmSH-_z3geSWePLJg,Baker Doe,"San Francisco, CA 94103",4,4.5,22,,180.0,1,0,0,0,1,0
+yuj03JWlXC9GSjucBBnwew,Beluga,"5323 Geary Blvd, San Francisco, CA 94121",4,4.0,18,(415) 379-3903,285.0,1,0,0,0,1,0
+5vAr0fMMF1BBW-ZJgr3UYg,Villa Taverna,"27 Hotaling Pl, San Francisco, CA 94111",4,4.5,16,(415) 981-2333,150.0,1,0,0,0,1,0
+sBD7nKk90HJt9J5K5ROmYw,Unagi Shop,"704 Post St, San Francisco, CA 94109",4,4.0,11,(415) 839-1268,255.0,1,0,0,0,1,1
+c0E_gK7tYpm4XeS2ut8-ig,Precita Market & Deli,"35 Precita Ave, San Francisco, CA 94110",4,3.5,9,(415) 821-2113,780.0,1,0,0,0,1,0
+yUa_V0-kqPzTu3f7tT4-SA,Reform Club,"2331 Mission St, San Francisco, CA 94110",4,5.0,5,(415) 689-6446,240.0,1,0,0,0,1,0
+s0b3Y6dW-O8rwxDjJNz3UQ,Luckyrice Feast,"1 Ferry Bldg, San Francisco, CA 94111",4,3.5,4,,0.0,1,0,0,0,1,0
+mQcPH4b77-fPh7yFuqLctQ,Mandarin Lounge,"222 Sansome St, Mandarin Oriental, San Francisco, CA 94104",4,2.0,2,(415) 276-9888,0.0,1,0,0,0,1,0

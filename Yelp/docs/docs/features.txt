@@ -1,0 +1,37 @@
+# Topic and BDD feature stories
+
+## Topic: 
+Given a location and certain price level, what makes a restaurant more popular than others (i.e. have higher weighted average of ratings and review counts)?
+
+## BDD stories: 
+**Feature 1**: Automatic table generation based on correlation analysis, sentiment analysis and user specified attributes (ex. Restaurant ratings, location, etc.)
+- Scenario 1-1: 
+  - As: an investor looking to invest in a restaurant on Delmar Loop
+  - I want: to know if the restaurant I’m planning to invest in would benefit from a garage expansion.
+  - So that: I can profit from my investment based on the data
+  - Given: a dataset of restaurant information and ratings/reviews
+  - When: these dataset are refined with correlation analysis
+  - Then: I should be able to see which restaurants have potential to perform better following a renovation
+- Scenario 1-2: 
+  - As: a restaurant owner in St. Louis
+  - I want: to know how I can maintain/gain a competitive advantage over restaurants in my area if I shorten/extend my operating hours
+  - So that: I can attract more people and generate more revenue at the lowest cost (time and money spent in keeping the restaurant open, etc.)
+  - Given: a dataset of restaurant information and ratings/reviews
+  - When: these dataset are refined with correlation analysis
+  - Then: I should be able to see how the duration of operating hours has affected other restaurants, either positively or negatively.
+
+**Feature 2**: List generation based on location, time and price range that outputs a rank of popular restaurants 
+- Scenario 2-1: 
+  - As:a first time visitor to New York City
+  - I want: to know the top three must-go restaurants within my price range, time range, and location. 
+  - So that: I can go to a good restaurant that accommodates my travel schedule and fits my budget
+  - Given: a dataset of restaurant information and ratings/reviews
+  - When: these datasets are filtered by location, operating time, and ratings/review and weighed for relevance by some algorithm
+  - Then: I should be able to eat well and invest time that I would have spent searching for restaurants into doing other things
+- Scenario 2-2:
+  - As: a businessman who wants to have breakfast before I can catch up my 8am train
+  - I want: to know where I can find a restaurant open at 7am
+  - So that: I don’t have to waste my time going around to find an open restaurant.
+  - Given: a dataset of restaurant information and ratings/reviews
+  - When: these datasets are filtered and refined on operating hours
+  - Then: I should be able to find a restaurant and have breakfast as quickly as possible so that I can catch up my train.

@@ -1,0 +1,101 @@
+id,name,location,price,rating,review_count,display_phone,avg_open_minutes,is_location,is_gender_neutral_restrooms,is_open_to_all,is_wheelchair_accessible,is_display_phone,is_restaurant_reservations
+4yPqqJDJOQX69gC66YUDkA,Peter Luger,"178 Broadway, Brooklyn, NY 11211",4,4.0,6746,(718) 387-7400,608.57,1,0,0,1,1,0
+nI1UYDCYUTt23TpGxqnLKg,Buddakan,"75 9th Ave, New York, NY 10011",4,4.0,4495,(212) 989-6699,394.29,1,0,0,1,1,0
+b8a-8u_A51v2IzyjLVsx6w,Del Frisco's Double Eagle Steakhouse,"1221 Ave Of The Americas, New York, NY 10020",4,4.0,3384,(212) 575-5129,617.14,1,0,0,1,1,0
+veq1Bl1DW3UWMekZJUsG1Q,Gramercy Tavern,"42 E 20th St, New York, NY 10003",4,4.5,3294,(212) 477-0777,660.0,1,0,1,1,1,0
+pQuZDnefX038xurT1BhDXA,Keens Steakhouse,"72 W 36th St, New York, NY 10018",4,4.0,3021,(212) 947-3636,546.43,1,0,0,0,1,0
+vRrVSB-LegwUwIxpkeRVtQ,Le Bernardin,"155 W 51st St, The Equitable Bldg, New York, NY 10019",4,4.5,2849,(212) 554-1515,286.5,1,0,0,0,1,0
+-hUvO0C0A-pGZdiSKvjoFw,Babbo,"110 Waverly Pl, New York, NY 10011",4,4.0,2587,(212) 777-0303,300.0,1,1,1,1,1,0
+nRO136GRieGtxz18uD61DA,Eleven Madison Park,"11 Madison Ave, New York, NY 10010",4,4.5,2385,(212) 889-0905,285.0,1,0,0,0,1,0
+H_KyiRhwho8rdlw_R93_0Q,Marea,"240 Central Park S, New York, NY 10019",4,4.0,2333,(212) 582-5100,241.07,1,0,1,1,1,0
+7EaiwMVaNdQibSs0yYkE5Q,Sushi Yasuda,"204 E 43rd St, New York, NY 10017",4,4.0,2261,(212) 972-1001,247.5,1,1,0,1,1,0
+kB-lmHs7yNwLIlQyp0kMmQ,Quality Meats,"57 W 58th St, New York, NY 10019",4,4.0,2247,(212) 371-7777,297.5,1,0,1,0,1,0
+qLLxS7RwNEjP_jq_KQrPfA,Traif,"229 S 4th St, Brooklyn, NY 11211",4,4.5,2002,(347) 844-9578,300.0,1,1,0,1,1,0
+PBUIaPtgnhmdHE3KHglK-g,Jean-Georges,"1 Central Park W, New York, NY 10023",4,4.0,1996,(212) 299-3900,205.0,1,1,0,0,1,0
+7iY35991NhQ1AShJZCNZgA,Sakagura,"211 E 43rd St, New York, NY 10017",4,4.0,1866,(212) 953-7253,268.64,1,1,1,1,1,0
+DZaN3bNWfwcm__sNw5bvDg,Daniel,"60 E 65th St, New York, NY 10065",4,4.5,1842,(212) 288-0033,300.0,1,0,0,1,1,0
+1DfbZ0VsSCg9g1KILmnvzQ,Per Se,"10 Columbus Cir, Fl 4, New York, NY 10019",4,4.5,1842,(212) 823-9335,210.0,1,0,0,0,1,0
+TYKqS9eoC4xiixTNP_xsMQ,STK Steakhouse Downtown NYC,"26 Little West 12th St, New York, NY 10014",4,3.5,1775,(646) 624-2444,608.57,1,0,0,0,1,0
+L3L6xDdrS8c67BLZROg79A,Smith & Wollensky,"797 3rd Ave, New York, NY 10022",4,3.5,1710,(212) 753-1530,672.86,1,0,1,1,1,0
+zGAQqDu0Ak2khVYs9WdQxw,Sushi Nakazawa,"23 Commerce St, New York, NY 10014",4,4.5,1703,(212) 924-2212,217.5,1,1,1,1,1,0
+DZE4ThXa7d0kSXnR3Hb-kg,Junoon,"19 W 24th St, New York, NY 10010",4,3.5,1687,(212) 490-2100,234.0,1,1,0,1,1,0
+_gzXNKarTxagBp6_PkmQKw,Gotham Restaurant,"12 E 12th St, New York, NY 10003",4,4.0,1674,(212) 380-8660,555.0,1,0,0,0,1,0
+hk3ohp_A4L4UgWTexDxf_Q,Gallaghers Steakhouse,"228 W 52nd St, New York, NY 10019",4,4.0,1636,(212) 586-5000,632.14,1,0,1,1,1,0
+7B2XMvV5uGuKyl19-HTSvg,Fogo de Chão Brazilian Steakhouse,"40 W 53rd St, New York, NY 10019",4,4.0,1630,(212) 969-9980,664.29,1,0,0,0,1,0
+28CNHYULci66pJAz-0_pOg,COTE Korean Steakhouse,"16 W 22nd St, New York, NY 10010",4,4.0,1615,(212) 401-7986,360.0,1,0,0,1,1,0
+7_hGsGEkHrjgAiYVjrCFnw,Carbone,"181 Thompson St, New York, NY 10012",4,4.0,1586,(212) 254-3000,290.0,1,1,0,1,1,0
+B_HFzZkFsZgmzcea6R4exw,One If By Land Two If By Sea,"17 Barrow St, New York, NY 10014",4,3.5,1531,(212) 255-8649,261.43,1,0,0,1,1,0
+VnjcxOUuZAeJMiDIU-7hUQ,Churrascaria Plataforma,"316 W 49th St, New York, NY 10019",4,4.0,1486,(212) 245-0505,505.71,1,0,1,1,1,0
+bEXTA_Gwo2oVg4gnFd9fNA,Ai Fiori,"400 5th Ave, Ste 2, New York, NY 10018",4,4.0,1457,(212) 613-8660,227.65,1,0,1,1,1,0
+SxKvgnkMMZdhBJcxxKQnww,Nobu Fifty Seven,"40 W 57th St, New York, NY 10019",4,4.0,1431,(212) 757-3000,230.36,1,0,0,1,1,0
+sSSV7G16yUijp-Peq4fmsA,Benjamin Steakhouse,"52 E 41st St, New York City, NY 10017",4,4.0,1390,(212) 297-9177,815.0,1,0,1,1,1,0
+5VMaxD9JBGZTqacKU6yCSw,Peter Luger Steak House,"255 Northern Blvd, Great Neck, NY 11021",4,4.0,1389,(516) 487-8800,591.43,1,0,0,1,1,0
+4XX-zF8h5Lvrr22_tqU6-Q,The River Café,"1 Water St, Brooklyn, NY 11201",4,4.0,1269,(718) 522-5200,330.0,1,0,0,1,1,0
+1m6viubAWUgsTgguIrJT6A,Cosme,"35 E 21st St, New York, NY 10010",4,3.5,1218,(212) 913-9659,233.33,1,0,0,1,1,0
+yKOTFgZmTFeas8Pvt077vA,The Russian Tea Room,"150 W 57th St, New York, NY 10019",4,3.0,1206,(212) 581-7100,677.14,1,1,1,0,1,0
+dqXZa8fcvHsFvtZVtwRNkA,Old Homestead Steak House,"56 9th Ave, New York, NY 10011",4,3.5,1170,(212) 242-9040,260.0,1,1,0,1,1,0
+_LJFf9YqpYxvExTvVxb7Rw,The Modern,"9 W 53rd St, New York, NY 10019",4,4.5,1136,(212) 333-1220,165.0,1,1,0,1,1,0
+m6sYBuozGY1JhnHlBf1Bzg,BondST,"6 Bond St, New York, NY 10012",4,4.0,1122,(212) 777-2500,-38.57,1,1,0,0,1,0
+bpOgimL_paWkF1AusXE8cA,The View Restaurant & Lounge,"1535 Broadway, New York, NY 10036",4,3.0,1114,(212) 704-8900,300.0,1,0,1,1,1,0
+DijUyfUGs6WoN4dp0_OANQ,Strip House - Downtown,"13 E 12th St, New York, NY 10003",4,4.0,1080,(212) 328-0000,360.0,1,0,0,0,1,0
+CVt2yjexkUP-jdv5NCV8aQ,Rails Steakhouse,"10 Whitehall Rd, Towaco, NJ 07082",4,4.0,1075,(973) 335-0006,402.86,1,0,1,0,1,0
+Rgm8BwcoqfIVSl2QSEOhbQ,Craft,"43 E 19th St, New York, NY 10003",4,4.0,1069,(212) 780-0880,278.57,1,1,1,1,1,0
+4Objcs7HXSGuzpb0SOa-Jw,Blue Hill,"75 Washington Pl, New York, NY 10011",4,4.5,1067,(212) 539-1776,321.43,1,1,0,0,1,0
+MGRo61aHFUeRlWhSbTv2NA,Sushi By M,"300 E 5th St, New York, NY 10003",4,4.5,1059,(347) 688-8101,270.0,1,1,1,1,1,0
+mhhTORjUdXj-UIDjyGmhBg,Estiatorio Milos - Midtown New York,"125 W 55th St, New York, NY 10019",4,4.0,1053,(212) 245-7400,321.43,1,0,0,1,1,0
+IY9NuJdUQHkTjBqZYfFNSQ,Sparks Steak House,"210 E 46th St, New York, NY 10017",4,3.5,1036,(212) 687-4855,570.0,1,0,0,1,1,0
+XAHfErhn_JujythNCmGl1w,Salinas,"136 9th Ave, New York, NY 10011",4,4.0,989,(212) 776-1990,354.0,1,0,0,0,1,0
+iAoHFfB_T8U31PhIzD-o_g,Mastro's Steakhouse,"1285 6th Ave, New York, NY 10019",4,4.0,900,(212) 459-1222,501.43,1,0,0,1,1,0
+Vzx-7-jSEBz2g8NuGVhHvQ,Philippe By Philippe Chow,"33 E 60th St, New York, NY 10065",4,3.5,895,(212) 644-8885,280.0,1,0,0,0,1,0
+f7apP8A_0_KqcGQTK4V2TQ,Aquavit,"65 E 55th St, New York, NY 10022",4,4.0,865,(212) 307-7311,192.0,1,1,0,0,1,0
+wSGZA3DOFSUvALZRKCM_Sw,Tanoshi Sushi Sake Bar,"1372 York Ave, New York, NY 10021",4,4.5,826,(917) 265-8254,191.54,1,1,1,0,1,1
+qU3ejLMndurKQTkM01gutg,Zuma,"261 Madison Ave, New York, NY 10016",4,3.5,792,(212) 544-9862,286.25,1,0,0,1,1,0
+j0Q-yyxS2WiL3foCJEV4eg,Dirt Candy,"86 Allen St, New York, NY 10002",4,4.0,787,(212) 228-7732,300.0,1,1,0,1,1,0
+RqCMsa0IuHWhML0BEjW8_w,Boulud Sud,"20 W 64th St, New York, NY 10023",4,4.0,786,(212) 595-1313,310.0,1,0,0,0,1,0
+3Gz07E5YJjDTJPSuzsAStQ,Ocean Prime,"123 W 52nd St, New York, NY 10019",4,4.5,770,(212) 956-1404,544.29,1,0,0,1,1,0
+MmXZLVwWcYugi_TXSHmjeQ,Sushi by Bou Times Square,"132 W 47th St, New York, NY 10036",4,4.5,754,(917) 268-7268,270.0,1,1,0,1,1,0
+YvWQMlMjtYmVmheH97tTlQ,Crab House All You Can Eat Seafood,"135 E 55th St, New York, NY 10022",4,4.5,749,(212) 933-0264,514.29,1,1,1,1,1,0
+fVsH6QIJPzXpVbgmeiolsA,Jungsik,"2 Harrison St, New York, NY 10013",4,4.5,738,(212) 219-0900,260.0,1,1,0,1,1,0
+UmbueYC2QcDFJy6ju7M6dw,Porter House Bar and Grill,"10 Columbus Cir, New York, NY 10019",4,3.5,728,(212) 823-9500,230.36,1,0,0,1,1,0
+VVlHJ6_sJbRAodV5lCzBnA,Kanoyama,"175 2nd Ave, New York, NY 10003",4,4.0,718,(212) 777-5266,317.14,1,1,0,0,1,0
+00mykkev3tKCjTsKV60yOA,Sushi of Gari 46,"347 W 46th St, New York, NY 10036",4,4.0,715,(212) 957-0046,285.0,1,1,0,0,1,0
+sGqKDtizXj3tg9jnAc9FeQ,K Rico Steakhouse,"772 9th Ave, New York, NY 10019",4,4.5,702,(212) 757-9393,360.0,1,1,0,1,1,0
+1_pK5aQ47atF50oAKHADhA,Indian Accent,"123 W 56th St, New York, NY 10019",4,4.5,702,(212) 842-8070,285.0,1,1,0,1,1,0
+obFs12x7mgYPGxgalBd22w,Le Coucou,"138 Lafayette St, New York, NY 10013",4,4.0,680,(212) 271-4252,250.71,1,1,0,0,1,0
+oBORgWrnY4rRVyhPsYaTWw,Nusr-Et Steakhouse,"60 W 53rd St, New York, NY 10019",4,3.5,660,(212) 315-3660,720.0,1,0,0,0,1,0
+d-DQwNxs77Pah2ys0q7w1Q,American Cut Steakhouse Tribeca,"363 Greenwich St, New York, NY 10013",4,4.0,650,(212) 226-4736,300.0,1,0,0,1,1,0
+diCW3Pj1PTVRSyol_d7cZw,Chef's Table at Brooklyn Fare,"431 W 37th St, New York, NY 10018",4,4.5,647,(212) 216-9700,827.14,1,1,0,0,1,0
+AJjQ9qMUqYj4_tWZ_m1TRw,The River Palm Terrace,"1416 River Rd, Edgewater, NJ 07020",4,4.0,639,(201) 224-2013,647.14,1,0,0,1,1,0
+bHGETjP_InKy0sIVHFgHyw,Sushi of Gari,"402 East 78th St, New York, NY 10075",4,4.0,635,(212) 517-5340,300.0,1,1,0,1,1,0
+432F7ulSgnm1fNyefqgrNw,Strip House,"15 W 44th St, New York, NY 10036",4,4.0,626,(212) 336-5454,458.57,1,1,0,0,1,0
+hFZ5qw8gvWiBUbmbahSalg,Wolfgang's Steakhouse,"409 Greenwich St, Tribeca, New York, NY 10013",4,4.0,619,(212) 925-0350,617.14,1,0,0,0,1,0
+qpkFmGyvbZv-g2fbwyNQUg,Bowery Meat Company,"9 E 1st St, New York, NY 10003",4,4.0,607,(212) 460-5255,300.0,1,0,0,1,1,0
+K_nsaXmlsyg0I8PoIjPXrA,Morton's The Steakhouse,"551 5th Ave, New York, NY 10017",4,4.0,607,(212) 972-3315,514.29,1,0,0,1,1,0
+jyNwEtwgwiF_3rVKV-MzWw,The Capital Grille,"1 Garden State Plz, Paramus, NJ 07652",4,4.0,604,(201) 845-7040,617.14,1,0,0,1,1,0
+fiNNzhD1BRLP8iA1r3m2Cg,Uncle Jack's Steakhouse - Westside,"440 9th Ave, New York, NY 10001",4,3.5,604,(212) 244-0005,570.0,1,0,0,1,1,0
+pDwhlX9jNBGnjvyGR9jYWQ,Gabriel Kreuther,"41 W 42nd St, New York, NY 10036",4,4.5,597,(212) 257-5826,240.0,1,1,1,1,1,0
+RYoc4EBUNOtgbg7c32OG9A,Atoboy,"43 E 28th St, New York, NY 10016",4,4.5,582,(646) 476-7217,257.14,1,1,0,0,1,0
+ypqK8DWM8Bcs43YveSJnNw,Manhatta,"28 Liberty St, Fl 60, New York, NY 10005",4,4.5,582,(212) 230-5788,330.0,1,0,0,1,1,0
+0k_yetDBIfPLcFHEIxkBEQ,Fogo de Chão Brazilian Steakhouse,"235 Old Country Rd, Garden City Long Island, NY 11514",4,3.5,577,(516) 588-7100,305.0,1,0,0,0,1,0
+VuR3lhMA80aH42jrBM_C8A,Duane Park,"308 Bowery, New York, NY 10012",4,4.5,571,(212) 732-5555,-984.0,1,1,0,0,1,1
+vscYK65F_MUH8WqACKSdog,The Musket Room,"265 Elizabeth St, New York, NY 10012",4,4.0,569,(212) 219-0764,360.0,1,0,0,0,1,0
+SKoMUaQewpMdj1Mg8QvBNw,Nobu Downtown,"195 Broadway, New York, NY 10007",4,3.5,561,(212) 219-0500,302.14,1,0,0,1,1,0
+YWA7h0vC25Xyvq3xb_pMxA,Ruth's Chris Steak House,"1000 Harbor Blvd, Lincoln Harbor, Weehawken, NJ 07086",4,4.0,539,(201) 863-5100,345.0,1,0,1,1,1,0
+k7DdoOr_vkFhaGtSOmHwFg,The Palm Court,"768 5th Ave, New York, NY 10019",4,3.5,535,(212) 546-5300,990.0,1,0,0,0,1,0
+je92kXXWjANmiN-dfwNapg,Sushi Dojo,"110 1st Ave, New York, NY 10009",4,4.0,534,(646) 692-9398,330.0,1,1,0,0,1,0
+A5VEyiXOSdP0D-rbztjX9Q,Catch Steak,"88 9th Ave, New York, NY 10011",4,3.5,529,(212) 858-8899,308.57,1,0,0,0,1,0
+_0WFGjXuenlBixOlbSlGeQ,Crown Shy,"70 Pine St, New York, NY 10005",4,4.0,521,(212) 517-1932,390.0,1,0,1,1,1,0
+7OwoncdLdUlwh6JMwSz_GQ,The Top of the Standard,"848 Washington St, New York, NY 10014",4,4.0,519,(212) 645-7600,385.71,1,1,0,0,1,0
+jR09vZmJnwKPw4DyMxgwnw,Sushi on Jones,"348 Bowery, New York, NY 10012",4,4.0,501,(917) 270-1815,600.0,1,0,0,0,1,0
+0Q3xCYWK2N-wJfXjLa9dFg,Bâtard,"239 West Broadway, New York, NY 10013",4,4.0,497,(212) 219-2777,210.0,1,1,0,0,1,0
+KIIYvTOc0Uv90aUHEGvoSg,La Grenouille,"3 E 52nd St, New York, NY 10022",4,4.0,490,(212) 752-1495,300.0,1,0,1,1,1,0
+qrncvjkiKN5Z-JC06ygy6A,Hutong,"731 Lexington Ave, New York, NY 10022",4,3.5,485,(212) 758-4800,625.71,1,1,1,1,1,0
+oJZq1JmKalXXjqWRKfIjwA,Sushi Azabu,"428 Greenwich St, New York, NY 10013",4,4.0,483,(212) 274-0428,300.0,1,1,1,0,1,0
+zR92VSkXj1rt5KTJ15bkAw,Benjamin Steakhouse Prime,"23 E 40th St, New York, NY 10016",4,4.5,474,(212) 338-0818,604.29,1,1,1,1,1,0
+dOxHYQmBR14Fa2C1X8oMMQ,Sushi Lab,"132 W 47th St, New York, NY 10036",4,4.5,472,(212) 432-0000,233.08,1,1,1,0,1,0
+bzT0mSZ-X4qkZfQ3jI7icQ,Bryant & Cooper Steak House,"2 Middle Neck Rd, Roslyn, NY 11576",4,3.5,458,(516) 627-7270,548.57,1,0,0,1,1,0
+HbRpu_sO3ouX0a9CiRTXEA,Christo's Steak House,"4108 23rd Ave, Astoria, NY 11105",4,4.0,458,(718) 777-8400,280.0,1,0,1,1,1,0
+ihd2cISx6muy6bKVPhA4cg,Queensyard,"20 Hudson Yards, New York, NY 10001",4,3.5,457,(212) 377-0780,261.43,1,1,0,1,1,0
+3hRE9hN7Yp9AHJD8ahAVDQ,MarkJoseph Steakhouse,"261 Water St, New York, NY 10038",4,4.0,453,(212) 277-0020,525.0,1,0,0,0,1,0
+LmjIvh6gRGzxFBI99doR9w,Liberty Prime Steakhouse,"111 Montgomery St, Jersey City, NJ 07302",4,4.0,450,(201) 333-3633,617.14,1,1,0,0,1,0
+PGeL1b4xNJggpZsHEGoxjg,Mr Chow,"121 Hudson St, New York, NY 10013",4,3.0,449,(212) 965-9500,330.0,1,0,0,0,1,0

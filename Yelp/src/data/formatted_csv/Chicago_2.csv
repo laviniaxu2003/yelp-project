@@ -1,0 +1,101 @@
+id,name,location,price,rating,review_count,display_phone,avg_open_minutes,is_location,is_gender_neutral_restrooms,is_open_to_all,is_wheelchair_accessible,is_display_phone,is_restaurant_reservations
+cKZNbMvoqJaUe7n6lf6i7w,Wildberry Pancakes and Cafe,"130 E Randolph St, Chicago, IL 60601",2,4.5,9139,(312) 938-9777,420.0,1,0,0,1,1,0
+xoi7Cw7FoknAx5p880RtWQ,Au Cheval,"800 W Randolph St, Chicago, IL 60607",2,4.5,8298,(312) 929-4580,786.43,1,1,1,1,1,0
+DXwSYgiXqIVNdO9dazel6w,Pequod's Pizzeria,"2207 N Clybourn Ave, Chicago, IL 60614",2,4.0,7478,(773) 327-1512,265.71,1,0,0,1,1,0
+8vFJH_paXsMocmEO_KAa3w,Lou Malnati's Pizzeria,"439 N Wells St, Chicago, IL 60654",2,4.0,7041,(312) 828-9800,737.14,1,0,0,0,1,0
+pVPyt3TugMd8FW5LGznkQQ,Kuma's Corner - Belmont,"2900 W Belmont Ave, Chicago, IL 60618",2,4.0,5329,(773) 604-8769,694.29,1,0,0,1,1,0
+ziIfrqtyupmeNlPAOx6jTw,Quartino Ristorante,"626 N State St, Chicago, IL 60654",2,4.0,5325,(312) 698-5000,788.57,1,0,0,1,1,0
+y8jVBaHh8ntYkVqDXpsi1Q,Cafe Ba-Ba-Reeba!,"2024 N Halsted St, Chicago, IL 60614",2,4.0,4678,(773) 935-5000,475.71,1,0,1,1,1,0
+LPwAwxEjetjdNh7Uadro3g,Smoque BBQ,"3800 N Pulaski Rd, Ste 2, Chicago, IL 60641",2,4.5,4662,(773) 545-7427,560.0,1,1,0,0,1,0
+t2nXebM7aqTj_qq6saZ89g,Eataly Chicago,"43 E Ohio St, Chicago, IL 60611",2,4.0,4179,(312) 521-8700,840.0,1,0,0,1,1,0
+jGiKIJCVLZHXQDSNnSLPsw,Xoco,"449 N Clark St, Chicago, IL 60654",2,4.0,3860,(312) 723-2131,600.0,1,0,0,1,1,0
+Z2nOMPedr7XYhgYhILJjEA,Piece Brewery and Pizzeria,"1927 W North Ave, Chicago, IL 60622",2,4.0,3811,(773) 772-4422,660.0,1,0,0,0,1,0
+B_04jjMZjeGGKjaPcR3Kig,Three Dots and A Dash,"435 N Clark St, Back alley on Hubbard St, Chicago, IL 60654",2,4.0,3759,(312) 610-4220,514.29,1,0,0,0,1,0
+WBU0yq9J8qiYQfI_fh2P1Q,Crisp,"2940 N Broadway Ave, Chicago, IL 60657",2,4.5,3488,(773) 697-7610,570.0,1,1,0,0,1,0
+Bxd9Y2PsdvIOGIKFQh53RQ,Giordano's,"130 E Randolph St, Chicago, IL 60601",2,4.0,3454,(312) 616-1200,677.14,1,0,0,1,1,0
+_StOUGMGMmENR44zAEoDrA,Big Star,"1531 N Damen Ave, Chicago, IL 60622",2,3.5,3378,(773) 235-4039,655.71,1,0,0,1,1,0
+9SY1qjFBIo8W48W6OTGWGg,Batter & Berries,"2748 N Lincoln Ave, Chicago, IL 60614",2,4.0,3363,(773) 248-7710,368.57,1,1,0,1,1,0
+vvhfPV-Llkd4fE2SHuLVvA,The Gage,"24 S Michigan Ave, Chicago, IL 60603",2,4.0,3303,(312) 372-4243,754.29,1,0,1,0,1,0
+z_qEuUuRWIq4O-YufXHf1w,Giordano's,"730 N Rush St, Chicago, IL 60611",2,3.5,3030,(312) 951-0747,677.14,1,0,0,0,1,0
+cxAkuwv7p4gm4Coixw7h9A,Lou Malnati's Pizzeria,"805 S State St, Chicago, IL 60605",2,4.0,2993,(312) 786-1000,737.14,1,0,0,0,1,0
+ULEy88tbRkbwnDOOBdUCUQ,Molly's Cupcakes,"2536 N Clark St, Chicago, IL 60614",2,4.0,2926,(773) 883-7220,582.86,1,1,0,1,1,0
+QNbWTNuAEMWOurHN8rMXnA,Chicago Pizza And Oven Grinder Company,"2121 N Clark St, Chicago, IL 60614",2,4.0,2901,(773) 248-2570,462.86,1,0,0,0,1,0
+5D5GiHm67V4thed30Etzhg,Summer House Santa Monica,"1954 N Halsted St, Chicago, IL 60614",2,4.0,2826,(773) 634-4100,702.86,1,0,1,1,1,0
+zIXZtgiir9CVF-iZeeAvaQ,RAMEN-SAN,"59 W Hubbard St, Chicago, IL 60654",2,4.0,2806,(312) 377-9950,720.0,1,1,1,1,1,0
+LYppbvgJlBG0SqjSKFiFGg,Sapori Trattoria,"2701 N Halsted St, Chicago, IL 60614",2,4.5,2714,(773) 832-9999,325.0,1,1,1,1,1,0
+s1JPKx5lAeoq7QU8pmN-5A,MingHin Cuisine,"2168 S Archer Ave, Chicago, IL 60616",2,4.0,2706,(312) 808-1999,840.0,1,1,1,1,1,0
+ibreTMGGaQSanZttUchjKg,Gino's East - Magnificent Mile,"162 E Superior St, Chicago, IL 60611",2,3.5,2669,(312) 266-3337,617.14,1,0,1,1,1,0
+CwPi6NVuJIZZx4IBcTekFQ,Yolk - South Loop,"1120 S Michigan Ave, Chicago, IL 60605",2,4.0,2641,(312) 789-9655,450.0,1,0,1,1,1,0
+7vsOVA4wrHP6f3DMQdD8og,Volare Ristorante Italiano,"201 E Grand Ave, Chicago, IL 60611",2,4.0,2608,(312) 410-9900,402.86,1,0,0,0,1,1
+o4MU9gK7epWUMv2WVW1qrA,Yolk - Streeterville,"355 E Ohio St, Chicago, IL 60611",2,4.0,2562,(312) 822-9655,450.0,1,0,1,1,1,0
+4wreIFjaPMppyEnzKHbozg,Grand Lux Cafe,"600 N Michigan Avenue At Ontario, Chicago, IL 60611",2,3.5,2540,(312) 276-2500,711.43,1,0,0,0,1,1
+m5_GCJP2W4zEJnyVgxa3eA,Longman & Eagle,"2657 N Kedzie Ave, Chicago, IL 60647",2,4.0,2537,(773) 276-7110,582.86,1,0,1,1,1,0
+JR5TOTAgxBj4YLfNQ3Dljw,Mindy's Bakery,"1623 N Milwaukee Ave, Chicago, IL 60647",2,4.0,2503,(773) 489-1747,450.0,1,0,0,1,1,0
+F7IQngaDDBgYvhA3U31q-g,Irazú Costa Rican Restaurant & Catering,"1865 N Milwaukee Ave, Chicago, IL 60647",2,4.5,2374,(773) 252-5687,630.0,1,1,1,1,1,0
+zXDVdB7jofrt1IWODlOtUA,Beatrix,"519 N Clark St, Chicago, IL 60654",2,4.0,2334,(312) 284-1377,874.29,1,0,1,1,1,0
+f1P5hZSitUEAC-mtXlBB7w,Del Seoul,"2568 N Clark St, Chicago, IL 60614",2,4.5,2322,(773) 248-4227,514.29,1,0,1,1,1,0
+mCHto10PBQOKnefm7gholg,90 Miles Cuban Café,"2540 W Armitage Ave, Chicago, IL 60647",2,4.0,2315,(773) 227-2822,634.29,1,1,0,1,1,1
+o54U2VkQama8FI30qDkWvw,"The Chicago Diner, Lakeview","3411 N Halsted St, Chicago, IL 60657",2,4.0,2298,(773) 935-6696,668.57,1,1,0,0,1,0
+sR4EOfPuI-at41uIxIZPhw,Hopleaf Bar,"5148 N Clark St, Chicago, IL 60640",2,4.0,2252,(773) 334-9851,677.14,1,0,0,1,1,0
+ktBZ4IKFmuTsOM8vrjbuBA,Wildberry Pancakes and Cafe,"1383 N Meacham Rd, Schaumburg, IL 60173",2,4.5,2217,(847) 517-4000,420.0,1,0,0,1,1,0
+OKOfoisduqP24uK3WYvx7Q,Revolution Brewing,"2323 N Milwaukee Ave, Chicago, IL 60647",2,4.0,2191,(773) 227-2739,640.0,1,0,1,1,1,0
+BPg56t_UUCjZCK6i0o6xkQ,Eleven City Diner,"1112 S Wabash Ave, Chicago, IL 60605",2,3.5,2162,(312) 212-1112,415.71,1,0,1,1,1,0
+eUlykGltBGH0RC5lkwx2eg,Honey Butter Fried Chicken,"3361 N Elston Ave, Chicago, IL 60618",2,4.0,2157,(773) 478-4000,620.0,1,1,0,1,1,0
+lgjRFg3M-1N416W41DHsTQ,Ramen Wasabi,"2101 N Milwaukee Ave, Chicago, IL 60647",2,4.0,2126,(773) 227-8180,267.27,1,0,0,1,1,0
+riT822EnU7y_5eCuJsd9sA,Cindy's Rooftop,"12 S Michigan Ave, Chicago, IL 60603",2,4.0,2115,(312) 792-3502,754.29,1,1,1,1,1,0
+4i1Ny2zIE1VJSU9gLMkHqg,Lula Cafe,"2537 N Kedzie Blvd, Chicago, IL 60647",2,4.5,2110,(773) 489-9554,342.5,1,1,1,1,1,0
+1hJYOI26FjCQ-Ce6iKAvug,Cafecito,"7 N Wells, Chicago, IL 60606",2,4.5,2071,(312) 263-4750,540.0,1,0,0,1,1,0
+_UJ3KqtHIHjExbAg-iIGUA,Greek Islands Restaurant,"200 S Halsted St, Chicago, IL 60661",2,4.0,2061,(312) 782-9855,680.0,1,0,0,1,1,0
+763ARZeDvQfhXZvkDlKtFw,DMK Burger Bar,"2954 N Sheffield Ave, Chicago, IL 60657",2,4.0,2055,(773) 360-8686,587.14,1,1,1,1,1,0
+9mhqcimD0CYvqxzfj_VXnQ,Little Bad Wolf,"1541 W Bryn Mawr Ave, Chicago, IL 60660",2,4.5,2026,(773) 942-6399,591.43,1,1,0,1,1,0
+0hfDRVaGSydijN5du1HCzg,Bar Siena,"832 W Randolph St, Chicago, IL 60607",2,4.0,2022,(312) 492-7775,505.71,1,1,0,1,1,0
+euO3-H92LCivH2B0CQPlnw,Chicago q,"1160 N Dearborn St, Chicago, IL 60610",2,4.0,1980,(312) 642-1160,522.86,1,0,1,1,1,0
+PZe0q_153VHUnaR-8dOTJg,The Dearborn,"145 N Dearborn St, Chicago, IL 60602",2,4.5,1979,(312) 384-1242,685.71,1,1,1,1,1,0
+dux6UvpMGJuHquFA3JfR3A,Green Street Smoked Meats,"112 N Green St, Chicago, IL 60607",2,4.5,1976,(312) 754-0431,698.57,1,0,1,1,1,0
+4Gxtzba86P8mY3ZgFeZ2IA,Hub 51,"51 W Hubbard St, Chicago, IL 60654",2,4.0,1956,(312) 828-0051,642.86,1,0,0,0,1,0
+ALwH81_sqskLmwfWS-_eeQ,Tank Noodle,"4953 N Broadway, Chicago, IL 60640",2,4.0,1891,(773) 878-2253,620.0,1,0,0,0,1,0
+nd1KFxtZHXIMLqPtgubLpQ,M henry,"5707 N Clark St, Chicago, IL 60660",2,4.0,1887,(773) 561-1600,360.0,1,1,1,1,1,0
+_d5Br6nZWpBNwL-4isroJA,Yuzu Sushi & Robata Grill,"1751 W Chicago Ave, Chicago, IL 60622",2,4.0,1862,(312) 666-4100,248.57,1,0,0,0,1,0
+KomhK0JD5cleEW55YTw7MQ,Sun Wah Bar-B-Que,"5039 N Broadway, Chicago, IL 60640",2,4.0,1843,,630.0,1,0,0,0,1,0
+HoNTrjxDYquS_o_tYupHrg,Joy Yee Noodle,"2139 S China Pl, Chicago, IL 60616",2,3.5,1814,(312) 328-0001,690.0,1,0,0,0,1,0
+psz-vCo_OxNt21o6D0UfAw,Firecakes Donuts,"68 W Hubbard St, Chicago, IL 60654",2,4.0,1807,(312) 329-6500,964.29,1,0,0,1,1,0
+nO8Yrt4l4JLSvCAkkwrk1Q,Gyu-Kaku Japanese BBQ,"210 E Ohio St, Chicago, IL 60611",2,4.0,1790,(312) 266-8929,677.14,1,0,0,0,1,0
+NOKQi1saEWWp-cbUhkUtFQ,Velvet Taco,"1110 N State St, Chicago, IL 60610",2,4.0,1767,(312) 763-2654,514.29,1,1,0,0,1,0
+LU-NBsbLAwvzKlopsVeB7w,Weber Grill Restaurant,"539 N State St, Chicago, IL 60654",2,3.5,1760,(312) 467-9696,650.0,1,0,0,1,1,0
+0fFLUKl71vv3eNV2xhikEw,Spacca Napoli,"1769 W Sunnyside Ave, Chicago, IL 60640",2,4.0,1753,(773) 878-2420,360.0,1,1,1,1,1,0
+VA0magU4cMCkM0uJ_hx0sg,Sweet Mandy B's,"1208 W Webster Ave, Chicago, IL 60614",2,4.5,1733,(773) 244-1174,557.14,1,1,0,0,1,0
+FqzYCiJ29FGw6KFAGrpuJQ,Lou Malnati's Pizzeria,"1120 N State St, Chicago, IL 60610",2,4.0,1721,(312) 725-7777,737.14,1,0,0,0,1,0
+ElCbMJRjgu9LDj4MxOKXew,Big Jones,"5347 N Clark St, Chicago, IL 60640",2,3.5,1716,(773) 275-5725,681.43,1,0,1,1,1,0
+GEpXn9rtTMtIj5NsGFiNQw,The Bad Apple,"4300 N Lincoln Ave, Chicago, IL 60618",2,4.0,1697,(773) 360-8406,338.57,1,1,0,0,1,0
+Psi34XLTOtVqLYS9StO1hA,Tweet,"5020 N Sheridan Rd, Chicago, IL 60640",2,4.0,1692,(773) 728-5576,360.0,1,1,0,1,1,0
+_b69OdBNLhysN1jFlYNQiA,The Bongo Room,"1470 N Milwaukee Ave, Chicago, IL 60622",2,4.0,1675,(773) 489-0690,300.0,1,1,0,0,1,0
+zF9o33BVqLUOcCmnuB2eQw,Handlebar,"2311 W North Ave, Chicago, IL 60647",2,4.0,1654,(773) 384-9546,857.14,1,1,0,1,1,0
+9LaA6_oGpgHCJWhlAkbnIw,Pizano's Pizza,"61 E Madison St, Chicago, IL 60603",2,3.5,1618,(312) 236-1777,660.0,1,0,0,1,1,0
+o58Cq5udbf18ZLb8MQpgUQ,Pizzeria Uno,"29 E Ohio St, Chicago, IL 60611",2,3.5,1599,(312) 321-1000,677.14,1,1,1,1,1,0
+vofANrgotem6XRBBf5sc7A,Jake Melnick's Corner Tap,"41 E Superior St, Chicago, IL 60611",2,4.0,1479,(312) 266-0400,638.57,1,0,1,1,1,0
+dLS8GPg-K1O-zJ3VJAtiyg,India House Restaurant - Chicago,"59 W Grand Ave, Chicago, IL 60654",2,3.5,1473,(312) 645-9500,244.29,1,0,0,1,1,0
+tuJraaFffIS_JNK_4ZqGTA,Ema,"74 W Illinois St, Chicago, IL 60654",2,4.5,1467,(312) 527-5586,668.57,1,0,0,1,1,0
+yBRaSkuYwFhYEoucDyD0lA,Lao Sze Chuan,"2172 S Archer Ave, Chicago, IL 60616",2,3.5,1460,(312) 326-5040,795.0,1,0,0,0,1,0
+1zZvM7Zy__Oh533E4bt6_A,Tortas Frontera,"Terminal 3 - Gate K4, 10000 W O'Hare Ave, Terminal 3 Concourse K Gate K4, Chicago, IL 60666",2,3.5,1452,(877) 672-7467,930.0,1,0,0,0,1,0
+CPj1XHGBsWOFiQpdxOyOxw,Friends Sushi,"710 N Rush St, Chicago, IL 60611",2,4.0,1452,(312) 787-8998,647.14,1,1,0,0,1,0
+T9xKvh9GxwnuU_4WjYZb9w,Wildberry Pancakes and Cafe,"196 E Pearson St, Chicago, IL 60611",2,4.5,1438,(312) 470-0590,420.0,1,0,0,1,1,0
+KXiClWndL6UyPJDt7y50zQ,La Scarola,"721 W Grand Ave, Chicago, IL 60610",2,4.0,1429,(312) 243-1740,360.0,1,0,0,0,1,0
+08X_5WTOVNvk4SgPRKBjjQ,Garcia's Restaurant,"4760 N Lincoln Ave, Chicago, IL 60625",2,3.5,1410,(773) 769-5600,720.0,1,0,0,0,1,0
+qsbqJTaZhkdEM9oJ6fxKNg,Uncle Julio's,"855 W North Ave, Chicago, IL 60642",2,3.0,1396,(312) 266-4222,677.14,1,0,0,0,1,0
+0rgC3hwvUKS3H07T84mbvQ,Goddess And The Baker,"33 S Wabash Ave, Chicago, IL 60603",2,4.0,1393,(312) 877-5176,514.29,1,1,1,1,1,0
+_n3OmwreEGPQmiHKklsD8w,San Soo Gab San,"5247 N Western Ave, Chicago, IL 60625",2,3.5,1389,(773) 334-1589,720.0,1,0,0,1,1,0
+BWKeQ9pUvTbw0Eoq3WK1WQ,Pequod's Pizza,"8520 Fernald Ave, Morton Grove, IL 60053",2,4.0,1386,(847) 470-9161,647.14,1,0,1,1,1,0
+D1K-vLXfA5-hppRzVY7q2w,Smoke Daddy,"1804 W Division St, Chicago, IL 60622",2,3.5,1385,(773) 772-6656,634.29,1,0,1,1,1,0
+WMFl__sFIUTW2Ph5aPHSRA,Giordano's,"9415 W Higgins Rd, Rosemont, IL 60018",2,4.0,1380,(847) 292-2600,668.57,1,0,0,0,1,0
+miYKBz-Z9eLOeyJRSjV5WQ,Magnolia Bakery Chicago,"108 N State St, Chicago, IL 60602",2,3.5,1380,(312) 346-7777,480.0,1,0,0,0,1,0
+LNtuCsJLk3E9y7I5sd5SjQ,Giordano's - Jackson,"223 W Jackson Blvd, Chicago, IL 60606",2,4.0,1377,(312) 583-9400,677.14,1,0,0,0,1,0
+0k018u1PAtfmkNRYk04yCQ,Tortas Frontera,"10000 W O'Hare Ave, Terminal 1 - Gate B11, Chicago, IL 60666",2,4.0,1369,(877) 672-7467,870.0,1,0,0,0,1,0
+7Es7EbTy_s1btAdowLeiPQ,Small Cheval- Wicker Park,"1732 N Milwaukee Ave, Chicago, IL 60647",2,4.5,1366,(312) 837-3859,660.0,1,1,0,1,1,0
+D6fRSj7vlfDC68hxVQFTDg,Sugar Factory - Rosemont,"5445 Park Pl, Mb Financial Park, Rosemont, IL 60018",2,2.5,1366,(847) 233-9010,445.71,1,0,0,1,1,0
+bjQFZfYCjR1UmnUYZUL9Zg,The Hampton Social - River North,"353 W Hubbard St, Chicago, IL 60654",2,4.0,1355,(312) 464-0500,531.43,1,0,1,1,1,0
+SZynkhN-6s6JJeH5KNVI3g,Miller's Pub,"134 S Wabash Ave, Chicago, IL 60603",2,3.5,1353,(312) 263-4988,180.0,1,0,0,0,1,0
+T_egMuf7xJHLdldzPqOaSQ,Qing Xiang Yuan Dumplings,"2002 S Wentworth Ave, Ste 103, Chicago, IL 60616",2,4.5,1346,(312) 799-1118,570.0,1,1,0,1,1,1
+YU3XvseN8keVmipgidQ94w,Antique Taco,"1360 N Milwaukee Ave, Chicago, IL 60622",2,4.0,1344,(773) 687-8697,580.0,1,1,0,0,1,0
+t2GHZEOKH0o8MU-n-ui1PA,Mitsuwa Marketplace,"100 E Algonquin Rd, Arlington Heights, IL 60005",2,4.5,1339,(847) 956-6699,660.0,1,0,0,1,1,0
+c9LCR5lJ7Lzg-BEg3FGCyA,Star of Siam,"11 E Illinois St, Chicago, IL 60611",2,3.5,1324,(312) 670-0100,677.14,1,0,0,1,1,0
+YqvenOJIqldcsj3CUsGhbQ,Boston Fish Market,"1225 E Forest Ave, Des Plaines, IL 60018",2,4.0,1302,(847) 296-1111,740.0,1,0,0,0,1,0

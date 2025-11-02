@@ -1,0 +1,91 @@
+id,name,location,price,rating,review_count,display_phone,avg_open_minutes,is_location,is_gender_neutral_restrooms,is_open_to_all,is_wheelchair_accessible,is_display_phone,is_restaurant_reservations
+pbEiXam9YJL3neCYHGwLUA,Alinea,"1723 N Halsted St, Chicago, IL 60614",4,4.5,2521,(312) 867-0110,300.0,1,1,0,0,1,0
+UK5Xb8xqUOUBi5vQu0bQXQ,Maple & Ash,"8 W Maple St, Chicago, IL 60610",4,4.0,2032,(312) 944-8888,285.0,1,0,0,1,1,0
+XKUZV9O2sRFLDIpAmwmG5g,Boka,"1729 N Halsted St, Chicago, IL 60614",4,4.5,1669,(312) 337-6070,257.14,1,0,1,1,1,0
+JMWtBuuNmTXqoBs06Wt_7w,RPM Steak,"66 W Kinzie St, Chicago, IL 60654",4,4.0,1646,(312) 284-4990,364.29,1,0,0,1,1,0
+WLcAdMilB7fDFIZLa2vI_w,STK Steakhouse,"9 W Kinzie St, Chicago, IL 60654",4,4.0,1498,(312) 340-5636,668.57,1,0,0,1,1,0
+Pcg4FtfbvSMMwrYuE1yVjQ,Mastro's Steakhouse,"520 N Dearborn St, Chicago, IL 60654",4,4.0,1473,(312) 521-5100,257.14,1,0,0,0,1,0
+rgHFY55p10VVur7N3s-z5Q,Roka Akor - Chicago,"456 N Clark St, Chicago, IL 60654",4,4.5,1399,(312) 477-7652,340.0,1,0,0,1,1,0
+Hl-pLrShf3sQpuFPGLO9vg,Chama Gaúcha Brazilian Steakhouse,"3008 Finley Rd, Downers Grove, IL 60515",4,4.5,1280,(630) 324-6002,304.29,1,0,0,0,1,0
+mPFMi734NXkvLFotygLrCA,Sepia,"123 N Jefferson St, Chicago, IL 60661",4,4.0,1251,(312) 441-1920,260.0,1,1,1,1,1,0
+VikWqZa32i70Qp-ETzw_lw,Hugo's Frog Bar & Fish House,"1024 N Rush St, Chicago, IL 60611",4,4.0,1131,(312) 640-0999,522.86,1,0,0,0,1,0
+UsuuTuxeqeiUXSgOMnJJKg,Topolobampo,"445 N Clark St, Chicago, IL 60654",4,3.5,1042,(312) 661-1434,270.0,1,0,0,0,1,0
+f1neY8Zd9xld7BB7G7mC0Q,Steak 48,"615 N Wabash Ave, Chicago, IL 60611",4,4.0,909,(312) 266-4848,394.29,1,1,0,1,1,0
+rnjz2KNgsQ2YaC_kjeuuAQ,Kinzie Chophouse,"400 N Wells St, Chicago, IL 60654",4,4.0,887,(312) 822-0191,545.0,1,0,0,0,1,0
+xF8ZBzcMGpBd6U5GAbb-hQ,Roister,"951 W Fulton Market, Chicago, IL 60607",4,4.0,877,,260.0,1,0,1,1,1,0
+p9TVco6JdcBxt_c_TtPcgw,Swift & Sons,"1000 West Fulton Market, Chicago, IL 60607",4,4.0,794,(312) 733-9420,338.57,1,0,0,0,1,0
+PpQ7LNHTEGNoY3g5GPBDyQ,Next,"953 W Fulton Market, Chicago, IL 60607",4,4.0,775,(312) 226-0858,360.0,1,1,0,0,1,0
+I2ke2-jIbXLkMFoxCGMIPA,El Hefe,"15 W Hubbard St, Chicago, IL 60654",4,3.0,762,(312) 548-6841,15.0,1,0,0,0,1,0
+8wARj6QqmnSkUqLwoBCn7w,Gibsons Italia,"233 N Canal St, Chicago, IL 60606",4,4.0,748,(312) 414-1100,745.71,1,0,0,1,1,0
+qniES81CNuYnTXhMQN0C9Q,Gibsons Bar & Steakhouse,"2105 Spring Rd, Oak Brook, IL 60523",4,4.0,670,(630) 954-0000,660.0,1,0,0,0,1,0
+3indeiPLPaIt_G1yb-lDMg,Perry's Steakhouse & Grille - Oak Brook,"5 Oakbrook Ctr, Oak Brook, IL 60523",4,4.0,659,(630) 571-1808,364.29,1,0,0,1,1,0
+bFWnNX0WIxrx13J_7xleeg,BLVD Steakhouse,"817 W Lake St, Chicago, IL 60607",4,4.0,650,(312) 526-3116,354.0,1,0,1,1,1,0
+C9zXJ484qD6K8o0ISOQI7w,North Pond,"2610 N Cannon Dr, Chicago, IL 60614",4,4.0,641,(773) 477-5845,174.0,1,0,1,1,1,0
+Ta8yuZ8K7SyFpfalI5pREA,The Capital Grille,"5340 N River Rd, Rosemont, IL 60018",4,4.5,588,(847) 671-8125,510.0,1,0,0,1,1,0
+bNXpwTSavHBV9zBk2lUlGA,Schwa,"1466 N Ashland Ave, Chicago, IL 60622",4,4.0,575,(773) 252-1466,210.0,1,1,0,0,1,0
+5zrksL0drFQBc8_zByiq_g,Rosebud Steakhouse,"192 E Walton Pl, Chicago, IL 60611",4,4.0,441,(312) 397-1000,437.14,1,0,0,1,1,0
+h5Yuu6yiOWg5ZHcgSkT2_A,RPM Seafood,"317 N Clark St, Chicago, IL 60654",4,4.0,393,(312) 900-9035,497.14,1,0,0,1,1,0
+_MnIiS_b3enHyx8Y62gd4Q,Oriole,"661 W Walnut St, Chicago, IL 60661",4,5.0,379,(312) 877-5339,360.0,1,1,0,0,1,0
+90-6FQYDxKp516WnO_jMpg,Galit,"2429 N Lincoln Ave, Chicago, IL 60614",4,4.5,369,(773) 360-8755,252.0,1,0,1,1,1,0
+sKXmrjavCIF0CYb9YlAg_A,GT Prime Steakhouse,"707 North Wells St, Chicago, IL 60654",4,4.0,369,(312) 600-6305,330.0,1,0,0,1,1,0
+56ZqV7bmT_yuKhR795-HPw,Vie Restaurant,"4471 Lawn Ave, Western Springs, IL 60558",4,4.5,364,(708) 246-2082,222.0,1,0,1,1,1,0
+m8qrUdRl8TCqvW-L6uWVsA,EL Ideas,"2419 W 14th St, Chicago, IL 60608",4,4.5,362,(312) 226-8144,246.0,1,1,0,0,1,0
+sU4fq-TWOhvJcjFI5GLL3w,The Grillroom Chophouse & Wine Bar,"33 W Monroe St, Chicago, IL 60603",4,3.5,352,(312) 960-0000,605.0,1,0,0,1,1,0
+rgaoVm01HFYC292weFuTXA,Goosefoot,"2656 W Lawrence Ave, Chicago, IL 60625",4,4.5,334,(773) 942-7547,330.0,1,0,1,1,1,0
+65-YoAsiOo1-1jPQxvZsog,El Che Steakhouse & Bar,"845 W Washington Blvd, Chicago, IL 60607",4,4.0,332,(312) 265-1130,320.0,1,0,1,1,1,0
+J553xKA41NRmEROrQ1R_6w,Wagyu House by The X Pot,"1147 S Delano Ct E, Chicago, IL 60605",4,4.5,306,(312) 585-8655,411.43,1,0,1,0,1,0
+XoQjz0JdZ7UjDkU8_Mj1aA,Odyssey Lake Michigan,"600 E Grand Ave, Navy Pier, Chicago, IL 60611",4,4.0,303,(866) 305-2469,930.0,1,1,0,0,1,0
+0UCI2vo5pro4VxQMrS0nSQ,Oceanique,"505 Main St, Evanston, IL 60202",4,4.0,293,(847) 864-3435,192.0,1,1,0,1,1,0
+_-iabPfkU8qd2R5ufpWFqQ,Morton's The Steakhouse,"1751 Freedom Dr, Naperville, IL 60563",4,4.0,278,(630) 577-1372,317.14,1,0,0,0,1,0
+mGnNer7raiilgF0JWCpGtw,The Office,"955 W Fulton Market, Chicago, IL 60607",4,4.5,275,(312) 226-0868,180.0,1,1,0,0,1,0
+L-JFa3cZEP8nEaC0tak_SA,Les Nomades,"222 E Ontario St, Chicago, IL 60611",4,4.5,271,(312) 649-9010,288.0,1,0,0,0,1,0
+h8mZa3L5TRGk9EZnpMxuSg,Arun's Thai Restaurant,"4156 N Kedzie Ave, Chicago, IL 60618",4,4.0,268,(773) 539-1909,247.5,1,0,0,1,1,0
+LeeIwHvIXFejO_cK0c9fYw,Smyth,"177 North Ada St, Chicago, IL 60607",4,4.0,265,(773) 913-3773,240.0,1,1,1,1,1,0
+k5qqAUpe2onzecwqTREhMA,Elske,"1350 W Randolph St, Chicago, IL 60607",4,4.0,255,(312) 733-1314,228.0,1,1,0,1,1,0
+xWptqqT5DATm36ae0VWRfA,Nobu Chicago,"854 W Randolph St, Chicago, IL 60607",4,4.0,252,(312) 779-8800,242.86,1,0,0,0,1,0
+uMHy8pweWndSPdiBNyXtYA,Cuvee,"308 W Erie St, Chicago, IL 60654",4,2.0,217,(312) 202-9221,-405.0,1,0,0,0,1,0
+yuQm2o-xp5gmBYFa_RAXjw,Cook Au Vin,"2256 N Elston Ave, Chicago, IL 60614",4,4.0,208,(773) 489-3141,480.0,1,1,0,1,1,0
+gagDF9de-sq8GXpPRkNUsQ,Morton's The Steakhouse,"1470 Mcconnor Pkwy, Schaumburg, IL 60173",4,3.5,206,(847) 413-8771,287.14,1,0,0,0,1,0
+_0cd42XJoVq2I9oaQryFuQ,Porto,"1600 W Chicago Ave, Chicago, IL 60622",4,3.0,196,(312) 600-6336,420.0,1,1,0,0,1,0
+RbmdznxjP4oqqTmrgSwI9A,Brindille,"534 N Clark St, Chicago, IL 60654",4,4.0,184,(312) 595-1616,305.0,1,0,0,0,1,0
+zeiZL3DR7L8ugfP_beKMbA,Fogo de Chão Brazilian Steakhouse,"1204 Oak Brook Commons 22nd St, Oak Brook, IL 60523",4,3.5,171,(630) 716-2929,305.0,1,0,0,0,1,0
+uGrvtr88xUMU7RrKfXvCGg,jeong,"1460 W Chicago Ave, Chicago, IL 60642",4,4.5,156,(312) 877-5016,270.0,1,0,0,0,1,0
+_CoQ7eTOpP3B-oGpip-Lpg,Omakase Yume,"651 W Washington Blvd, Ste 101, Chicago, IL 60661",4,4.5,143,(312) 265-1610,195.0,1,0,0,0,1,0
+kPt3MMzO1njXvxNiveygRA,Temporis,"933 N Ashland Ave, Chicago, IL 60622",4,4.5,136,(773) 697-4961,420.0,1,1,1,1,1,0
+zWLGeuw-a2qCcP2hljh2dw,Mako,"731 W Lake St, Chicago, IL 60661",4,4.5,132,(312) 988-0687,336.0,1,1,0,1,1,0
+3uKYAB16BWMQVh6607hbcQ,Shallots Bistro,"7016 Carpenter Rd, Skokie, IL 60077",4,3.5,128,(847) 677-3463,492.0,1,0,0,0,1,0
+aBJXEo86j5HJJlrN3RZMRA,United Polaris Lounge,"10000 W O'Hare, Concourse C, Terminal 1, Chicago, IL 60666",4,4.0,123,,810.0,1,1,0,0,1,0
+7gljJDVeVAIKsd9QyAhnrw,Omakase Takeya,"819 W Fulton Market, Chicago, IL 60607",4,4.0,110,(312) 666-7710,300.0,1,1,1,0,1,0
+tJWjsOHkO2mPh9rjq6XNYQ,EVER,"1340 W Fulton St, Chicago, IL 60607",4,4.5,101,,300.0,1,0,0,0,1,0
+KML-ctMyeT9OkmEO_zjQmw,Bazaar Meat by José Andrés,"120 N Wacker Dr, Chicago, IL 60606",4,4.0,100,(312) 820-6601,390.0,1,0,0,0,1,0
+Whzo0v2BefngG0S5kWzw7A,Milk Room,"12 S Michigan, Chicago, IL 60603",4,4.0,99,(312) 792-3535,348.0,1,0,1,1,1,0
+38_VQfTy1x_piR39MLsQyw,Indienne,"217 W Huron St, Chicago, IL 60654",4,4.5,97,,320.0,1,0,0,0,1,0
+yoN82xGgMEKjlfrBnGMMnA,Holu,"2101 S Jefferson St, Chicago, IL 60616",4,4.0,95,(312) 291-8472,377.14,1,0,0,1,1,0
+ufFy7jM3piuWWLbgbWyMVw,Tallgrass Restaurant,"1006 S State St, Lockport, IL 60441",4,4.0,90,(815) 838-5566,768.0,1,1,0,0,1,0
+ye_MroIpNmJKcv5CPKTB-g,Congress Pizzeria,"5925 W Diversey Ave, Chicago, IL 60639",4,2.0,86,(773) 745-3800,651.43,1,0,0,0,1,0
+q7Etvp6j0gF_t8j70rTJUg,Sushi Suite 202,"1816 N Clark St, Hotel Lincoln, Chicago, IL 60614",4,4.5,83,(312) 818-1156,351.43,1,0,0,1,1,0
+u40C8To19pTL9rQ3f2thJg,University Club of Chicago,"76 E Monroe St, Chicago, IL 60603",4,4.0,74,(312) 726-2840,0.0,1,0,0,1,1,0
+Uf1PX96VvJdx3o1-s1FQhA,Obelix,"700 N Sedgwick St, Chicago, IL 60654",4,4.5,69,(312) 877-5348,312.0,1,0,0,0,1,0
+58ntl-frEEB-SF_wvOuCPw,Evita Argentinian Steakhouse,"6112 N Lincoln Ave, Chicago, IL 60659",4,3.5,66,(773) 463-8482,400.0,1,1,0,1,1,0
+VsjM3nOASQpn1Kv5t3YLsQ,Esme Chicago,"2200 N Clark St, Chicago, IL 60614",4,4.0,63,,300.0,1,0,0,0,1,0
+dZaAmjss3qriXDmagaXL5Q,Rosebud Steakhouse - Munster,"9601 Calumet Ave, Munster, IN 46321",4,4.0,51,(219) 266-0050,437.14,1,0,0,0,1,0
+5pOqwy35kBQdcO3UKPoeeg,George Trois,"64 Green Bay Rd, Winnetka, IL 60093",4,5.0,33,,0.0,1,0,0,0,1,0
+uMPITmdY67X8U1XHJZA3jg,Windy City Pizza Works,"1025 Sibley Blvd, Calumet City, IL 60409",4,1.5,31,(708) 832-2300,638.57,1,1,0,1,1,0
+0f2CMhSwHF3IzdaY7TIjyA,Dendrino's,"18300 Oak Park Ave, Tinley Park, IL 60477",4,2.0,20,(708) 532-1639,0.0,1,0,0,0,1,0
+hI7NbllMIo1gaQYYtL6opQ,Starbucks,"130 S Mannheim Rd, Target, Hillside, IL 60162",4,1.5,16,(708) 375-5071,780.0,1,0,0,0,1,0
+gpCsHWy-Mxk0f2UG-OX5zw,Luigi's Pizza,"3806 Broadway, Gary, IN 46408",4,1.5,13,(219) 887-4951,621.43,1,0,0,0,1,0
+mhPyIa0PGW7R9mcZXwmRcA,American Airlines Admirals Club,"10000 W O'Hare Ave, Terminal 3 - Concourse L, Chicago, IL 60666",4,3.5,12,,0.0,1,0,0,0,1,0
+maC6QUaqpPmN7jPjdZcHmQ,Starbucks,"1800 W Lawrence Ave, MARIANOS RAVENSWOOD #8515, Chicago, IL 60640",4,2.0,12,(773) 334-3549,780.0,1,0,0,0,1,0
+cW2H3dNm67bwJaj7Jdj0LA,Birrieria Y Taqueria Arandas,"1738 W 47th St, Chicago, IL 60609",4,2.0,12,,0.0,1,1,0,0,1,0
+M_SHmR8bK9fV7q3mY1lADQ,I 94 Rib and Grill,"325 W 47th St, Chicago, IL 60609",4,3.0,11,(872) 818-7391,760.0,1,0,0,0,1,0
+Q4DHA8y5OMeiP3JFus7P0g,Congress Lounge,"520 S Michigan Ave, Chicago, IL 60605",4,1.5,10,(312) 427-3800,368.57,1,0,0,0,1,0
+jhf2SDqG4GkNDJHHJX_HiQ,Taqueria La Chiquita,"219 Main St, Bensenville, IL 60106",4,1.5,9,(630) 595-3530,0.0,1,0,0,0,1,0
+vYdpQNLEN6OBJG4beWe4Pg,Prairie Tap,"10000 W O'Hare Ave, Terminal 3, Chicago, IL 60666",4,2.0,9,,0.0,1,0,0,0,1,0
+TZgsOH3rYY6r9py3ZhdlEw,Midway Market,"6031 S Ellis Ave, Chicago, IL 60637",4,2.5,8,(773) 702-3347,180.0,1,0,0,0,1,0
+MxFOHXUM-fN6G7c9SeSGPg,Ken's Viaduct Lounge,"9809 Lawrence Ave, Schiller Park, IL 60176",4,4.5,7,(847) 678-7844,308.57,1,0,0,0,1,0
+UESXH1qAUCoV19DCtCCPtw,Tavern on the West End,"6950 W 95th St, Oak Lawn, IL 60453",4,4.0,7,(708) 430-1298,137.14,1,0,0,0,1,0
+Wzkss2eJ0cw_CYFRZ1y6uw,Speedway,"12700 South Pulaski Road, Alsip, IL 60803",4,1.5,5,(708) 385-0711,1440.0,1,0,0,0,1,0
+sHAyupU4rsjx4cKUFcGM6w,Fox Skybox,"O'Hare Airport, Terminal 2, Chicago, IL 60666",4,1.0,5,(773) 686-6105,0.0,1,0,0,0,1,0
+BvlGts3-tkUUCmGtMwMC2Q,The Peninsula Traditional Afternoon Tea,"108 East Superior St, Chicago, IL 60611",4,4.0,5,(312) 337-2888,0.0,1,0,0,0,1,0
+d5yIDFgpxbiLB2f2oQlmog,Le Royale Icing & Specialty Cakes,"65 E Oak St, 2N, Chicago, IL 60611",4,3.5,5,(312) 285-8670,0.0,1,1,0,0,1,0
+klVDQ7DFnqq2sxedhk-OnQ,West Indies Bakery,"841 E 79th St, Chicago, IL 60619",4,4.5,2,(773) 723-5927,0.0,1,0,0,0,1,0

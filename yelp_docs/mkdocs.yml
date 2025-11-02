@@ -1,0 +1,5 @@
+site_name: Yelp Reccomendations
+theme:
+    name: readthedocs
+
+docs_dir: /workspaces/Yelp/yelp_docs/mkdocs_ex.py

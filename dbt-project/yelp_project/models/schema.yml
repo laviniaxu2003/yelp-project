@@ -1,0 +1,243 @@
+version: 2
+
+sources:
+  - name: source
+    database: yelp-dataset-382923
+    schema: yelp1
+    tables:
+      - name: business
+        columns:
+          - name: id
+            tests:
+              - unique
+              - not_null
+          - name: name
+            tests:
+              - not_null
+
+          - name: price
+            tests:
+              - not_null
+              - is_in_range:
+                  min: 1
+                  max: 4
+              - is_valid_values:
+                  range: (1, 2, 3, 4)
+
+          - name: rating
+            tests:
+              - not_null
+              - is_in_range:
+                  min: 0
+                  max: 5
+
+          - name: review_count
+            tests:
+              - not_null
+              - is_numeric
+              - is_in_range:
+                  min: 0
+                  max: 100000
+    description: '{{ doc("overview") }}'
+
+models:
+  - name: rating_review_cnt_model
+    columns:
+      - name: id
+        tests:
+          - unique
+          - not_null
+      - name: name
+        tests:
+          - not_null
+
+      - name: price
+        tests:
+          - not_null
+          - is_in_range:
+              min: 1
+              max: 4
+          - is_valid_values:
+              range: (1, 2, 3, 4)
+
+      - name: rating
+        tests:
+          - not_null
+          - is_in_range:
+              min: 0
+              max: 5
+
+      - name: review_count
+        tests:
+          - not_null
+          - is_numeric
+          - is_in_range:
+              min: 0
+              max: 100000
+
+
+  - name: rating_contact_info_model
+    columns:
+      - name: id
+        tests:
+          - unique
+          - not_null
+      - name: name
+        tests:
+          - not_null
+
+      - name: price
+        tests:
+          - not_null
+          - is_in_range:
+              min: 1
+              max: 4
+          - is_valid_values:
+              range: (1, 2, 3, 4)
+
+      - name: rating
+        tests:
+          - not_null
+          - is_in_range:
+              min: 0
+              max: 5
+
+      - name: is_display_phone
+        tests:
+          - not_null
+          - is_valid_values:
+              range: (0,1)
+      
+      - name: is_location
+        tests:
+          - not_null
+          - is_valid_values:
+              range: (0,1)
+
+      - name: is_restaurant_reservations
+        tests:
+          - not_null
+          - is_valid_values:
+              range: (0,1)
+      
+      - name: contact_info_score
+        tests:
+          - not_null
+          - is_valid_values:
+              range: (0,1,2,3)
+      
+
+  - name: rating_avg_hours_model
+    columns:
+      - name: id
+        tests:
+          - unique
+          - not_null
+      - name: name
+        tests:
+          - not_null
+
+      - name: price
+        tests:
+          - not_null
+          - is_in_range:
+              min: 1
+              max: 4
+          - is_valid_values:
+              range: (1, 2, 3, 4)
+
+      - name: rating
+        tests:
+          - not_null
+          - is_in_range:
+              min: 0
+              max: 5
+      
+      - name: avg_open_minutes
+        tests:
+          - not_null
+          - is_numeric
+          - is_in_range:
+              min: 0
+              max: 100000
+
+  - name: rating_accessibility_model
+    columns:
+      - name: id
+        tests:
+          - unique
+          - not_null
+      - name: name
+        tests:
+          - not_null
+
+      - name: price
+        tests:
+          - not_null
+          - is_in_range:
+              min: 1
+              max: 4
+          - is_valid_values:
+              range: (1, 2, 3, 4)
+
+      - name: rating
+        tests:
+          - not_null
+          - is_in_range:
+              min: 0
+              max: 5
+
+      - name: is_open_to_all
+        tests:
+          - not_null
+          - is_valid_values:
+              range: (0,1)
+      
+      - name: is_gender_neutral_restrooms
+        tests:
+          - not_null
+          - is_valid_values:
+              range: (0,1)
+
+      - name: is_wheelchair_accessible
+        tests:
+          - not_null
+          - is_valid_values:
+              range: (0,1)
+      
+      - name: accessibility_score
+        tests:
+          - not_null
+          - is_valid_values:
+              range: (0,1,2,3)
+
+  - name: price_avg_statics_model
+    columns:
+      - name: price
+        tests:
+          - not_null
+          - is_in_range:
+              min: 1
+              max: 4
+          - is_valid_values:
+              range: (1, 2, 3, 4)
+      - name: average_open_minutes
+        tests:
+          - not_null
+          - is_numeric
+          - is_in_range:
+              min: 0
+              max: 100000
+      - name: average_rating
+        tests:
+          - not_null
+          - is_in_range:
+              min: 0
+              max: 5
+      - name: average_review_count
+        tests:
+          - not_null
+          - is_numeric
+          - is_in_range:
+              min: 0
+              max: 100000

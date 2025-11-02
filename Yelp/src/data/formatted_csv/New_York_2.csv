@@ -1,0 +1,101 @@
+id,name,location,price,rating,review_count,display_phone,avg_open_minutes,is_location,is_gender_neutral_restrooms,is_open_to_all,is_wheelchair_accessible,is_display_phone,is_restaurant_reservations
+V7lXZKBDzScDeGB8JmnzSA,Katz's Delicatessen,"205 E Houston St, New York, NY 10002",2,4.0,14845,(212) 254-2246,1054.29,1,0,0,1,1,0
+44SY464xDHbvOcjDzRbKkQ,Ippudo NY,"65 4th Ave, New York, NY 10003",2,4.0,10594,(212) 388-0088,677.14,1,0,0,1,1,0
+H4jJ7XB3CetIr1pg56CczQ,Levain Bakery - New York,"167 W 74th St, New York, NY 10023",2,4.5,9546,(917) 464-3769,780.0,1,0,0,0,1,0
+0CjK3esfpFcxIopebzjFxA,Joe's Shanghai,"46 Bowery St, New York, NY 10013",2,4.0,7106,(212) 233-8888,660.0,1,0,0,0,1,0
+WIhm0W9197f_rRtDziq5qQ,Lombardi's Pizza,"32 Spring St, New York, NY 10012",2,4.0,6550,(212) 941-7994,634.29,1,1,0,0,1,0
+jjJc_CrkB2HodEinB6cWww,LoveMama,"174 2nd Ave, New York, NY 10003",2,4.5,6386,(212) 254-5370,690.0,1,1,0,1,1,1
+a0IET3_yCFcO36OqGSsisg,Eataly NYC Flatiron,"200 5th Ave, New York, NY 10010",2,4.0,6047,(212) 229-2560,780.0,1,0,0,1,1,0
+UA2M9QFZghe-9th2KwLoWQ,Burger & Lobster - Flatiron NYC,"39 W 19th St, New York, NY 10011",2,4.0,5861,(646) 833-7532,642.86,1,1,1,1,1,0
+FEVQpbOPOwAPNIgO7D3xxw,Shake Shack Madison Square Park,"23RD Street And Madison Ave Square Park, Madison Square Park, New York, NY 10010",2,4.0,5817,(212) 889-6600,750.0,1,0,0,1,1,0
+nU4XBdvxDABXqZ6CnB8Dig,Clinton Street Baking Company,"4 Clinton St, New York, NY 10002",2,4.0,5692,(646) 602-6263,365.45,1,1,0,1,1,0
+U5hCNNyJmb7f3dmC1HTzSQ,Junior's Restaurant,"1515 Broadway, New York, NY 10036",2,4.0,5617,(212) 302-2000,608.57,1,1,1,1,1,0
+WHRHK3S1mQc3PmhwsGRvbw,Bibble & Sip,"253 W 51st St, New York, NY 10019",2,4.5,5601,(646) 649-5116,608.57,1,1,0,1,1,0
+ga6sRtE0l85iftw_5-W84Q,Dominique Ansel Bakery,"189 Spring St, New York, NY 10012",2,4.0,5310,(212) 219-2773,651.43,1,1,0,1,1,0
+xt4sa64WOrpJvZBDPNPNYg,Jacob's Pickles,"509 Amsterdam Ave, New York, NY 10024",2,4.0,5223,(212) 470-5566,857.14,1,1,0,1,1,0
+vbvtWBbO3Q-Q15w7aHxgVg,Max Brenner - New York,"841 Broadway, New York, NY 10003",2,3.5,5038,(646) 467-8803,805.71,1,0,0,1,1,0
+2ggi1luerd3Mf_C82JvCYg,Grimaldi's Pizzeria,"1 Front St, Brooklyn, NY 11201",2,3.5,4918,(718) 858-4300,587.14,1,0,0,0,1,0
+_tHF8-3rbyMesgdkQzB2yQ,Serendipity 3,"225 E 60th St, New York, NY 10022",2,3.0,4599,(212) 838-3531,737.14,1,1,0,1,1,0
+B3_K2kUVbYOU0VaLcj_LTw,Thai Villa,"5 E 19th St, G Floor, New York, NY 10003",2,4.5,4578,(212) 802-9999,287.14,1,1,0,1,1,0
+22nKUyCIbpnzR6R3_g1ptQ,Carmine's Italian Restaurant - Times Square,"200 W 44th St, New York, NY 10036",2,4.0,4466,(212) 221-3800,707.14,1,0,0,0,1,0
+kBZggrnSP1kcUMnsnfkTaQ,Nan Xiang Xiao Long Bao - Flushing,"39-16 Prince St, Ste 104, Flushing, NY 11354",2,4.0,4438,(718) 321-3838,505.71,1,1,0,1,1,0
+16ZnHpuaaBt92XWeJHCC5A,Olio e Più,"3 Greenwich Ave, New York, NY 10014",2,4.5,4160,(212) 243-6546,797.14,1,1,0,1,1,0
+oFSRNJrl9MOZCiFTNwP1Xw,Tops Diner,"500 Passaic Ave, East Newark, NJ 07029",2,4.5,4081,(973) 481-0490,900.0,1,0,1,1,1,0
+TN4RnyqHMSupRFot4Q-_EA,Ippudo Westside,"321 W 51st St, New York, NY 10019",2,4.0,4001,(212) 974-2500,677.14,1,1,0,1,1,0
+C8j0q4Ma_S5hBGuAI-aaww,Di Fara Pizza,"1424 Ave J, Brooklyn, NY 11230",2,4.0,3965,(718) 258-1367,480.0,1,0,0,0,1,0
+NN3mOWF5e_pnR1ArqM2bHQ,OBAO,"647 9th Ave, New York, NY 10036",2,4.0,3843,(212) 245-8880,707.14,1,1,0,1,1,0
+Jabgwad1_GoGRvm7Z3TkUA,Cuban Pete's,"428 Bloomfield Ave, Montclair, NJ 07042",2,3.0,3835,(973) 746-1100,660.0,1,0,0,1,1,0
+Hh9glEE_xDYT_pPUsRPXlA,Blend on the Water,"45-40 Center Blvd, Long Island City, NY 11109",2,4.0,3748,(718) 606-9851,720.0,1,1,0,1,1,0
+jnEv25Y2DosTq2sNnvmC9g,Los Tacos No.1,"75 9th Ave, Chelsea Market, New York, NY 10011",2,4.5,3746,,651.43,1,0,0,1,1,0
+UXVDyIzmO5kmJnlv-HDXLg,Cafeteria,"119 7th Ave, New York, NY 10011",2,3.5,3580,(212) 414-1717,780.0,1,1,1,1,1,0
+uoT2_Wrt1noD6kZOID7tUg,Jane Restaurant,"100 W Houston St, New York, NY 10012",2,4.0,3485,(212) 254-7000,780.0,1,1,0,1,1,0
+QVWmn5jmy_TPmg0G71Dk5g,Sea,"114 N 6th St, Brooklyn, NY 11211",2,3.5,3462,(718) 384-8850,705.0,1,1,0,0,1,0
+XzUW9MvEGOFs9_aNj11j2Q,Dinosaur Bar-B-Que,"700 W 125th St, New York, NY 10027",2,4.0,3418,(212) 694-1777,590.0,1,0,0,1,1,0
+RcqZmRj3mWiimohFnNA4Nw,Milk Bar,"251 E 13th St, New York, NY 10003",2,3.5,3403,(646) 692-4154,480.0,1,0,0,0,1,0
+ikazsJps1k-Br2FbunwCtg,Spot Dessert Bar,"13 St Marks Pl, New York, NY 10003",2,4.0,3352,(212) 677-5670,257.14,1,1,0,0,1,0
+NOh24SMS6k4pzNv8Ds7KDg,Cafe Habana,"17 Prince St, New York, NY 10012",2,4.0,3297,(212) 625-2001,797.14,1,1,1,1,1,0
+MKYhiSeXjahxh9O4Gqnimw,Grace Street,"17 W 32nd St, New York, NY 10001",2,4.0,3272,(917) 745-2125,741.43,1,1,1,0,1,0
+FhXjAc6nKLf414KxYujUHw,Roberta's,"261 Moore St, Brooklyn, NY 11206",2,4.0,3252,(718) 417-1118,668.57,1,1,0,1,1,0
+HxC2ZN010NxAFwjTqUVpzw,Rice To Riches,"37 Spring St, New York, NY 10012",2,4.0,3185,(212) 274-0008,342.86,1,1,0,1,1,0
+j9TdOBSQ1LRw8v3hW5fObQ,Pies-n-Thighs,"166 S 4th St, Brooklyn, NY 11211",2,4.0,3162,(347) 529-6090,702.86,1,1,1,1,1,0
+bL6gcUWgFt7mOZYT_FaGSg,Shake Shack Theater District,"691 8th Ave, New York, NY 10036",2,4.0,3123,(646) 435-0135,810.0,1,0,0,0,1,0
+bL6gcUWgFt7mOZYT_FaGSg,Shake Shack Theater District,"691 8th Ave, New York, NY 10036",2,4.0,3123,(646) 435-0135,810.0,1,0,0,0,1,0
+C-8mGN7lt5rIraO5n-15ug,The Smith,"956 2nd Ave, New York, NY 10022",2,4.0,3085,(212) 644-2700,882.86,1,1,1,1,1,0
+CVxz9B5ncpMwVK1bk_c1YA,Veselka,"144 2nd Ave, New York, NY 10003",2,4.0,3009,(212) 228-9682,917.14,1,1,0,1,1,0
+WG639VkTjmK5dzydd1BBJA,Rubirosa,"235 Mulberry St, New York, NY 10012",2,4.5,2958,(212) 965-0500,720.0,1,1,0,1,1,0
+tsiC3VpO-hZEb98Qk3p-DQ,Amy Ruth's,"113 W 116th St, New York, NY 10026",2,4.0,2958,(212) 280-8779,600.0,1,1,0,1,1,0
+LvzN8TrUGJRj_UkJV0cAtQ,Empanada Mama - Hell's Kitchen,"765 9th Ave, New York, NY 10019",2,4.0,2929,(212) 698-9008,1440.0,1,0,0,1,1,0
+-OixbLnFLCzQclxCSbUQ8w,Up Thai,"1411 2nd Ave, New York, NY 10021",2,4.5,2898,(212) 256-1188,638.57,1,1,0,1,1,0
+cCesIqo-LQt0cRlZAnrAZQ,Friedman's,"132 W 31st St, New York, NY 10001",2,4.0,2842,(212) 971-9400,750.0,1,1,1,1,1,0
+ogCC-lJJYnwXDvKGmKZ6Sw,Woorijip,"12 W 32nd St, New York, NY 10001",2,4.0,2839,(212) 244-1115,690.0,1,1,1,0,1,0
+Rc1lxc5lSKJYd162JHNMfQ,Bea,"403 W 43rd St, New York, NY 10036",2,4.0,2831,(212) 602-1910,-633.33,1,1,0,1,1,1
+MhceeLrM2_3mcKw5EGLY6A,Pure Thai Cookhouse,"766 9th Ave, New York, NY 10019",2,4.0,2798,(212) 581-0999,620.0,1,1,0,1,1,0
+iks1xNyp-uZnaeunOM2UPg,Magnolia Bakery Rockefeller Center,"1240 Ave of the Americas, New York, NY 10020",2,3.5,2793,(212) 767-1123,720.0,1,0,0,1,1,0
+al9HKZ3kCJipAJW4uxzj4A,Havana Central,"151 W 46th St, New York, NY 10036",2,4.0,2782,(212) 398-7440,668.57,1,0,1,1,1,1
+jco-hG2RrYPcy4vGXTFceQ,Jose Tejas,"700 US Hwy 1 N, Iselin, NJ 08830",2,4.0,2765,(732) 283-3883,630.0,1,0,0,0,1,0
+klAhw3xLQi9GF1tf_HnS7w,Izakaya MEW,"53 W 35th St, New York, NY 10001",2,4.5,2757,(646) 368-9384,218.57,1,0,0,0,1,0
+VrCCr45dhN-RRM107iptdg,Russ & Daughters,"179 E Houston St, New York, NY 10002",2,4.5,2721,(212) 475-4880,480.0,1,0,0,1,1,0
+JEQ00qBAepe0oSiUBdfIew,Taverna Kyclades,"3601 Ditmars Blvd, Astoria, NY 11105",2,4.0,2685,(718) 545-8666,664.29,1,1,0,1,1,0
+7Qvh0oFRsoqrO9qNlcMKXQ,Saigon Shack,"114 Macdougal St, New York, NY 10012",2,4.0,2659,(212) 228-0588,608.57,1,1,0,0,1,0
+ysqgdbSrezXgVwER2kQWKA,Juliana's,"19 Old Fulton St, Brooklyn, NY 11201",2,4.5,2618,(718) 596-6700,262.5,1,1,1,1,1,0
+DoSU8IPq-Py_YV3kYmXPfQ,Trattoria Trecolori,"254 West 47th St, New York, NY 10036",2,4.0,2617,(212) 997-4540,600.0,1,0,0,1,1,0
+O1fUmxt3kbV-rnyjBtzAfw,THEP Thai Restaurant,"1439 2nd Ave, New York, NY 10021",2,4.5,2563,(212) 899-9995,358.75,1,1,0,1,1,0
+xcfVHVZN7wPAFIUzMnV3Wg,Martha’s Country Bakery,"70-28 Austin St, Forest Hills, NY 11375",2,4.0,2550,(718) 544-0088,685.71,1,1,0,1,1,0
+LF1QAuvpfX7KGQlg2zMg6Q,John's of Bleecker Street,"278 Bleecker St, New York, NY 10014",2,4.0,2527,(212) 243-1680,647.14,1,1,0,1,1,0
+0L03onqNwxWLrbb_FCK79A,SriPraPhai Thai Restaurant,"64-13 39th Ave, Woodside, NY 11377",2,4.0,2521,(718) 899-9599,540.0,1,1,0,1,1,0
+96svxj2NIOrba2fBMZAqOQ,Bogota Latin Bistro,"141 5th Ave, Brooklyn, NY 11217",2,4.0,2465,(718) 230-3805,394.29,1,1,0,1,1,0
+wXpCNNTT2kqh-fTnSWXdEA,Shake Shack Upper West Side,"366 Columbus Ave, New York, NY 10024",2,4.0,2460,(646) 747-8770,750.0,1,0,0,1,1,0
+FZpm4_fbd6P984foOUejWg,Jongro BBQ,"22 W 32nd St, Fl 2, New York, NY 10001",2,4.0,2456,(212) 473-2233,355.71,1,0,1,1,1,0
+XxLGYdB0s8IkZ9QZtGKBZA,Burger Joint,"119 W 56th St, New York, NY 10019",2,3.5,2415,(212) 708-7414,720.0,1,0,0,1,1,0
+zOmgO8Di9Ui2bQHqSarUKg,John's of Times Square,"260 W 44th St, New York, NY 10036",2,4.0,2405,(212) 391-7560,720.0,1,0,0,1,1,0
+gXnC_aZR09BvqEQKGKFjBg,BCD Tofu House,"5W 32nd St, New York, NY 10001",2,4.0,2401,(212) 967-1900,475.71,1,0,0,1,1,0
+VtJd1l64kqUUyWacwK0J2Q,Veniero's,"342 E 11th St, New York, NY 10003",2,4.0,2348,(212) 674-7070,857.14,1,1,0,1,1,0
+xZ96vaoL-cQjfotmUKtjJQ,Barn Joo 35,"34 W 35th St, New York, NY 10001",2,4.0,2346,(212) 564-4430,625.71,1,1,0,0,1,0
+bRPq-Nmct5bOuOtsu8fC7Q,S'MAC,"197 1st Ave, New York, NY 10003",2,3.5,2341,(212) 358-7912,720.0,1,1,1,1,1,0
+oOsJn3leUnWDfErRWMf81g,Soco,"509 Myrtle Ave, Brooklyn, NY 11205",2,4.0,2337,(718) 783-1936,302.73,1,1,0,0,1,0
+M-odQWSEfsR2mVEw7nKG-g,Nyonya,"199 Grand St, New York, NY 10013",2,4.0,2336,(212) 334-3669,677.14,1,0,0,1,1,0
+NwrqmFGO-utVOG-eeDDuXg,Penelope,"159 Lexington Ave, New York, NY 10016",2,3.5,2334,(212) 481-3800,720.0,1,1,0,0,1,0
+mlGfXoxc8cEss8Yms6VrXg,Fette Sau,"354 Metropolitan Ave, Brooklyn, NY 11211",2,4.0,2321,(718) 963-3404,505.71,1,1,1,1,1,0
+x2ATnp8-hXFhr_XznPYPMw,5 Napkin Burger,"630 9th Ave, New York, NY 10036",2,4.0,2320,(212) 757-2277,694.29,1,1,0,0,1,0
+_usWsAYSKKV2q8xw-3ajrA,Nom Wah Tea Parlor,"13 Doyers St, New York, NY 10013",2,3.5,2318,(212) 962-6047,600.0,1,0,0,0,1,0
+Me4TxTbPPQZQopW1wOGx5g,Jack's Wife Freda,"226 Lafayette St, New York, NY 10012",2,4.0,2318,(212) 510-8550,827.14,1,1,1,1,1,0
+Me4TxTbPPQZQopW1wOGx5g,Jack's Wife Freda,"226 Lafayette St, New York, NY 10012",2,4.0,2318,(212) 510-8550,827.14,1,1,1,1,1,0
+NlsxuhV6CUONOyI7xk7-mw,Hill Country Barbecue Market,"30 W 26th St, New York, NY 10010",2,3.5,2315,(212) 255-4544,617.14,1,1,1,1,1,0
+ssGhu4n3emZ9kEPVf371IQ,Cookshop,"156 10th Ave, New York, NY 10011",2,4.0,2285,(212) 924-4440,617.14,1,1,0,1,1,0
+x0k5kFArHLijdY8-NEQ7Xg,Bengal Tiger Indian Food,"58 W 56th St, Fl 2, New York, NY 10019",2,4.5,2276,(212) 265-2703,306.25,1,1,0,0,1,0
+nkfUKb7oWQt54Uz9VQLhUg,Butcher Bar,"37-10 30th Ave, Astoria, NY 11103",2,4.0,2267,(718) 606-8140,724.29,1,1,0,0,1,0
+J9UA6rzI5WW_cDGjwDnF5g,Tsuru Ton Tan,"21 E 16th St, New York, NY 10003",2,4.0,2266,(212) 989-1000,561.43,1,1,0,1,1,0
+K144ThGmoIjX6Wh5-_Rn4Q,Ellen's Stardust Diner,"1650 Broadway, New York, NY 10019",2,3.5,2263,(212) 956-5151,1020.0,1,0,1,1,1,0
+x_t-FtDa5HVgc-wecp0HBg,Supreme Restaurant,"100 Mott St, New York, NY 10013",2,3.5,2241,(212) 966-3988,647.14,1,0,0,1,1,0
+4KHjnRNvrkKHchEznhlnSA,Sweet Chick,"164 Bedford Ave, Brooklyn, NY 11211",2,4.0,2229,(347) 725-4793,754.29,1,1,0,1,1,0
+w4cFJhUpjGXqqWBd3BbY4w,Freemans,"Freeman Alley, New York, NY 10002",2,4.0,2197,(212) 420-0012,702.86,1,1,1,1,1,0
+JeCtYANe0eqW8xe1SN3lWg,Turntable Chicken Jazz,"20 W 33rd St, New York, NY 10001",2,4.0,2168,(212) 714-9700,702.86,1,1,1,1,1,0
+boRM4i0UQswxQIp6CA9y_A,La Esquina - SoHo,"114 Kenmare St, New York, NY 10012",2,3.5,2162,(646) 613-7100,-630.0,1,1,1,1,1,0
+AwkQNXcPp7wi_BoSfAgxbA,Vincent's Clam Bar,"179 Old Country Rd, Carle Place, NY 11514",2,4.0,2158,(516) 742-4577,572.14,1,0,0,1,1,0
+MBpcYNiqrmr8qcFSeJK5mQ,Mad For Chicken,"157-18 Northern Blvd, Flushing, NY 11354",2,4.0,2107,(718) 321-3818,415.71,1,0,1,1,1,0
+W4hobe10Fy54MKqmLaObEg,Cafe Mogador,"101 St Marks Pl, New York, NY 10009",2,4.0,2106,(212) 677-2226,805.71,1,1,1,1,1,0
+xQ445GaWVN5Aa3sFX9OoIg,Buvette,"42 Grove St, New York, NY 10014",2,4.0,2094,(212) 255-3590,900.0,1,1,1,0,1,0
+srhEv1OqoK9W5JRdiMWDyw,Ayza Wine & Chocolate Bar,"11 W 31st St, New York, NY 10001",2,4.0,2093,(212) 714-2992,510.0,1,0,0,1,1,0
+1slRbWWMRkQahpuVOOfSWw,Havana Central,"630 Old Country Rd, Garden City, NY 11530",2,4.0,2088,(516) 739-7900,557.14,1,0,1,1,1,1
+RI-tVET-wKFeRNKm4cg0wQ,Sylvia's Restaurant,"328 Malcolm X Blvd, New York, NY 10027",2,3.5,2087,(212) 996-0660,608.57,1,0,0,0,1,0
+eIPiRkf6KCo9A9Ok-Nr_ow,Miss KOREA BBQ,"10 W 32nd St, 1st, 2nd & Fl 3, New York, NY 10001",2,3.5,2079,(212) 594-4963,660.0,1,0,0,1,1,0

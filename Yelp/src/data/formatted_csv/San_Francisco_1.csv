@@ -1,0 +1,101 @@
+id,name,location,price,rating,review_count,display_phone,avg_open_minutes,is_location,is_gender_neutral_restrooms,is_open_to_all,is_wheelchair_accessible,is_display_phone,is_restaurant_reservations
+SGRmnarrNuVEsAjYdEoA0w,El Farolito,"2779 Mission St, San Francisco, CA 94110",1,4.0,5369,(415) 824-7877,242.14,1,0,0,1,1,0
+76smcUUGRvq3k1MVPUXbnA,Mitchells Ice Cream,"688 San Jose Ave, San Francisco, CA 94110",1,4.5,4707,(415) 648-2300,720.0,1,0,1,1,1,0
+PTFxtXS47ZVRCdZIrEWvGw,Golden Boy Pizza,"542 Green St, San Francisco, CA 94133",1,4.5,4192,(415) 982-9738,604.29,1,0,0,1,1,0
+hqQoVK0vadOX7_4gN1sh3g,Saigon Sandwich,"560 Larkin St, San Francisco, CA 94102",1,4.5,3668,(415) 474-5698,630.0,1,0,0,0,1,0
+GXu3PD4IPsxIHpo011aydg,Bob's Donuts & Pastry Shop,"1621 Polk St, San Francisco, CA 94109",1,4.5,3605,(415) 776-3141,0.0,1,0,0,1,1,0
+m3xdxV8YNH5uh1N01xdnLA,Golden Gate Bakery,"1029 Grant Ave, San Francisco, CA 94133",1,4.5,3447,(415) 781-2627,720.0,1,0,0,0,1,0
+-sg6DqQNGyTMt0MHoY7diQ,Good Mong Kok Bakery,"1039 Stockton St, San Francisco, CA 94108",1,4.0,3341,(415) 397-2688,660.0,1,0,0,0,1,0
+83dXgt2nG98JJG2F7ai8AQ,Genki Crepes & Mini-Mart,"330 Clement St, San Francisco, CA 94118",1,4.0,2390,(415) 379-6414,715.71,1,0,0,1,1,0
+xDwEMq8kgT0eQepn90Jkvg,Arizmendi Bakery,"1331 9th Ave, San Francisco, CA 94122",1,4.5,2220,(415) 566-3117,630.0,1,0,0,0,1,0
+vMiM0kaavveZZ61lBe-LJg,Plentea,"341 Kearny St, San Francisco, CA 94108",1,3.5,2102,(415) 757-0223,720.0,1,0,0,1,1,0
+D1-_5ff4aic1-7rLqzUd4g,Yamo,"3406 18th St, San Francisco, CA 94110",1,4.0,2097,(415) 553-8911,670.0,1,1,0,0,1,0
+elgE2cUhKotsLoBUdghexQ,Devil's Teeth Baking Company,"3876 Noriega St, San Francisco, CA 94122",1,4.5,2086,(415) 683-5533,540.0,1,1,1,1,1,0
+I0UVBT1-k0LqUICRLr9l5A,Dynamo Donut & Coffee,"2760 24th St, San Francisco, CA 94110",1,4.0,1999,(415) 920-1978,522.86,1,1,0,1,1,0
+_RysiB_bqTgCBmG8W96H4A,In-N-Out Burger,"333 Jefferson, San Francisco, CA 94133",1,4.0,1984,(800) 786-1000,158.57,1,0,0,0,1,0
+o8mLw7SrcTPis4NcvLzsOw,Good Luck Dim Sum,"736 Clement St, San Francisco, CA 94118",1,4.0,1859,(415) 386-3388,690.0,1,0,0,1,1,0
+cegatrLOnlyeSgDpYOua2g,Sophie's Crepes,"1581 Webster St, Ste 275, San Francisco, CA 94115",1,4.0,1755,(415) 929-7732,600.0,1,0,0,1,1,0
+akXf1BdFZjQb2fO8Ca7FtA,Philz Coffee,"3101 24th St, San Francisco, CA 94110",1,4.5,1748,(415) 875-9370,741.43,1,1,0,1,1,0
+RrIduU6-SUNCanTEVF-hIQ,Marco Polo Italian Ice Cream,"1447 Taraval St, San Francisco, CA 94116",1,4.5,1702,(415) 731-2833,660.0,1,0,0,0,1,0
+JcVzpOTp7OH6l8AsM_wGdQ,Japanese Tea Garden,"75 Hagiwara Tea Garden Dr, Golden Gate Park, San Francisco, CA 94118",1,4.0,1624,(520) 451-6969,525.0,1,0,0,0,1,0
+vJaF4HdnmSVF_V0BjeKjtg,Blue Bottle Coffee - Ferry Building,"1 Ferry Building, Ste 7, San Francisco, CA 94111",1,4.0,1598,(510) 653-3394,720.0,1,0,0,0,1,0
+sT8TRzofJym5w0khZkOJhw,The Chairman,"2723 Oakdale Ave, San Francisco, CA 94124",1,4.0,1445,(415) 796-3906,300.0,1,0,1,1,1,0
+hWE2CDphzZ3nXlwv3Uk6Og,Philz Coffee,"201 Berry St, San Francisco, CA 94158",1,4.5,1438,(415) 875-9943,707.14,1,1,0,0,1,0
+V6L23CJAM9cm0zzWAhSwVA,Belly Good Cafe & Crepes,"1737 Post St, Ste 393, San Francisco, CA 94115",1,4.5,1402,(415) 346-8383,360.0,1,0,0,1,1,0
+s3Vi_0iue-hIRJ7O78JzRQ,The Ice Cream Bar,"815 Cole St, San Francisco, CA 94117",1,4.0,1389,(415) 742-4932,420.0,1,1,1,1,1,0
+2kigSyi7myx0-34YATi-Xw,Polly Ann Ice Cream,"3138 Noriega St, San Francisco, CA 94122",1,4.0,1365,(415) 664-2472,445.71,1,1,1,1,1,0
+loZXJPwZujUlDE6_wVY7dQ,Seniores Pizza,"2415 19th Ave, San Francisco, CA 94116",1,3.5,1359,(415) 661-2222,240.0,1,1,0,0,1,0
+ktbHckr43zcX80v-JiFsMw,In-N-Out Burger,"260 Washington St, Daly City, CA 94015",1,4.0,1305,(800) 786-1000,158.57,1,0,0,0,1,0
+NwqdohySKrDnK0RsAde9UA,Hot Sauce and Panko,"1468 Hyde St, San Francisco, CA 94109",1,4.5,1302,(415) 359-1908,426.0,1,0,0,0,1,0
+kEhq0qT_JFxgeh-pCS4lPA,The Sentinel,"37 New Montgomery St, San Francisco, CA 94105",1,4.0,1294,(415) 769-8109,450.0,1,0,0,0,1,0
+xK1P133qz2ANtykszvGHYg,Fil-Am Cuisine,"66 School St, Daly City, CA 94014",1,4.0,1252,(650) 992-6191,720.0,1,0,0,0,1,0
+erYYJowEw5Z_gqXdT0XuQQ,Tpumps,"1916 Irving St, San Francisco, CA 94122",1,3.5,1238,(510) 398-8499,638.57,1,0,0,0,1,0
+KH_Tpzy29VRGIrtVhNFY2w,Escape From New York Pizza,"1737 Haight St, San Francisco, CA 94117",1,4.0,1229,(415) 668-5577,737.14,1,0,0,0,1,0
+ofFgj0sd8iDQunY00hhDVQ,Garden Creamery,"3566 20th St, San Francisco, CA 94110",1,4.5,1222,(808) 224-6626,432.0,1,0,0,1,1,0
+7CR8EP4gV-oYXyNa2-PTcw,Golden Gate Fortune Cookie Factory,"56 Ross Aly, San Francisco, CA 94108",1,4.5,1217,(415) 781-3956,600.0,1,0,0,0,1,0
+PGJbyscmFcjFwQdrSDkoJg,Tacos Sinaloa,"2138 International Blvd, Oakland, CA 94606",1,4.5,1188,(510) 535-1206,240.0,1,0,0,1,1,0
+SEZpdigGSqVNWnyANNIMeA,Butter,"354 11th St, San Francisco, CA 94103",1,4.0,1161,(415) 863-5964,-312.0,1,1,0,1,1,0
+cf6el4kGXe686x4Kb6F18Q,Swensen's,"1999 Hyde St, San Francisco, CA 94109",1,4.5,1157,(415) 775-6818,600.0,1,0,1,1,1,0
+8LEnV8Z0-YKPWb1nLKgQHQ,Loving Cup,"2356 Polk St, San Francisco, CA 94109",1,4.0,1149,(415) 440-6900,497.14,1,1,0,1,1,0
+Pvr9hnB4RP54crj4gdTUag,Kasa Indian Eatery,"4001 18th St, San Francisco, CA 94114",1,3.5,1139,(415) 621-6940,600.0,1,1,1,1,1,0
+Fo5Wscbb9rwcLuaO-sc2zQ,Delicious Dim Sum,"752 Jackson St, San Francisco, CA 94133",1,4.0,1115,(415) 781-0721,600.0,1,0,0,0,1,0
+wsPDEO08w_lH0x123_YEXg,Philz Coffee,"549 Castro St, San Francisco, CA 94114",1,4.5,1105,(415) 875-9656,737.14,1,1,1,1,1,0
+qu975NgOv1n1oAS2RDheyg,Pineapple King Bakery,"1915 Irving St, San Francisco, CA 94122",1,4.5,1057,(415) 702-6118,608.57,1,0,0,1,1,0
+lwHhXgzuW8yYqILkwrhxdQ,Kowloon Tong Dessert Cafe,"393 7th Ave, San Francisco, CA 94118",1,3.5,1046,(415) 876-1289,440.0,1,1,1,1,1,0
+loo6obEjNPGZwOJfhKTKNQ,Trad'r Sam,"6150 Geary Blvd, San Francisco, CA 94121",1,3.5,1021,(415) 221-0773,-60.0,1,1,0,0,1,0
+Ct5GgouaAvcegaaP4gR0EA,El Porteño Empanadas,"1 Ferry Bldg, Ste 18, San Francisco, CA 94111",1,4.0,1009,(415) 513-4529,565.71,1,0,0,0,1,0
+o0SCABG4LGBKmIjiIB6WIQ,The Yellow Submarine,"503 Irving St, San Francisco, CA 94122",1,4.0,1004,(415) 681-5652,410.0,1,0,0,0,1,0
+ZD5-5Gu44WrcsYtw7qMgiw,Palmyra,"700 Haight St, San Francisco, CA 94117",1,4.0,996,(415) 896-4172,698.57,1,1,0,0,1,0
+VQPtsRVNTFkFptcXDTtIyg,Urban Ritual,"488 Fell St, San Francisco, CA 94102",1,4.5,974,(415) 590-2873,557.14,1,0,0,0,1,0
+VnU_7mWzHWhmiAPJoQeFeg,El Farolito,"2950 24th St, San Francisco, CA 94110",1,4.0,940,(415) 641-0758,227.14,1,1,0,1,1,0
+RmSm5ps0zgYer9xxApBVrQ,Golden Island Cafe,"1300 Noriega St, San Francisco, CA 94122",1,3.5,938,(415) 759-9118,617.14,1,1,0,1,1,0
+MTIqLOBdISaon4G22qb5Lg,Thorough Bread & Pastry,"248 Church St, San Francisco, CA 94114",1,4.5,936,(415) 558-0690,504.0,1,1,0,1,1,0
+-STLHuhs2WXTOa1ucsRb_w,Joe’s Ice Cream,"5420 Geary Blvd, San Francisco, CA 94121",1,4.0,918,(415) 751-1950,608.57,1,1,1,1,1,0
+XwN8iZohq2qkfM0rPqzDOQ,Uno Dos Tacos,"595 Market, San Francisco, CA 94105",1,4.0,909,(415) 974-6922,625.0,1,1,1,1,1,0
+AsmIi9jXkb9ACliVB4Fp9w,Saint Frank Coffee,"2340 Polk St, San Francisco, CA 94109",1,4.5,881,(415) 881-8062,660.0,1,1,0,1,1,0
+v5-upYI3belSfXOeT1dNWw,Alimento,"507 Columbus Ave, San Francisco, CA 94133",1,4.5,833,(415) 296-9463,900.0,1,0,0,0,1,0
+tQE4SPlX9ZlFSbF4JPU4pg,"La Boulangerie de San Francisco, Pine","2325 Pine St, San Francisco, CA 94115",1,4.5,827,(415) 440-0356,480.0,1,0,1,1,1,0
+CfU_8BIc6SX7lhDYAB9Xkw,Liguria Bakery,"1700 Stockton St, San Francisco, CA 94133",1,4.5,821,(415) 421-3786,348.0,1,0,0,0,1,0
+xaYfmUNTchH56sdxjHulfg,Zen Yai Thai Restaurant,"771 Ellis St, San Francisco, CA 94109",1,4.0,817,(415) 885-0725,290.0,1,0,0,1,1,0
+g00-FKar6K7uHtIlTa7YGw,House Of Bagels,"5030 Geary Blvd, San Francisco, CA 94118",1,3.5,806,(415) 752-6000,510.0,1,0,0,0,1,0
+cAaJQI_clNuEl5PRmrabGA,Gordo Taqueria,"2252 Clement St, San Francisco, CA 94121",1,3.5,798,(415) 387-4484,685.71,1,0,0,0,1,0
+hcGPjfWl8RnmxewFaGemdQ,El Rio,"3158 Mission St, San Francisco, CA 94110",1,4.0,789,(415) 282-3325,204.0,1,1,0,0,1,0
+AQviX2W0XXJqYtc73KaNxQ,Marcello's Pizza,"420 Castro St, San Francisco, CA 94114",1,4.0,776,(415) 863-3900,514.29,1,1,1,1,1,0
+2RXWZrFy8nWrjmdS5KilrQ,Eastern Bakery,"720 Grant Ave, San Francisco, CA 94108",1,4.0,766,(415) 982-5157,240.0,1,0,0,0,1,0
+168JCbfPASa30FoHZZaIEg,Boba Guys,"1522 Fillmore St, San Francisco, CA 94115",1,4.0,756,(415) 967-2622,582.86,1,1,0,1,1,0
+j9EVcmunMUIFut_EpsYrog,Caffe Trieste,"601 Vallejo St, San Francisco, CA 94133",1,4.0,753,(415) 392-6739,900.0,1,0,0,0,1,0
+F877QW8fR8CKIdPBWKyzLg,Holy Cow Nightclub,"1535 Folsom St, San Francisco, CA 94103",1,2.5,751,(415) 757-7560,-480.0,1,1,0,0,1,0
+2EGucgCJbPhkHjPTnZCzrg,El Farolito,"4817 Mission St, San Francisco, CA 94112",1,4.0,744,(415) 337-5500,310.71,1,1,0,0,1,0
+fZvOxrSLjw39vkYyA466YA,Uncle Boy's,"245 Balboa St, San Francisco, CA 94118",1,4.0,744,(415) 742-4468,335.0,1,0,0,0,1,0
+pXV02Lj-jWt6rgHRQzJmqA,Emmy's Restaurant,"1923 Ocean Ave, San Francisco, CA 94127",1,3.0,739,(415) 585-8887,780.0,1,1,0,0,1,0
+_2_1FQO_DGzeCTky0x9DQA,Arizmendi Bakery,"1268 Valencia St, San Francisco, CA 94110",1,4.5,730,(415) 826-9218,660.0,1,1,0,0,1,0
+YfTg4ghDPIF48HxcFQvJdQ,Li Po Cocktail Lounge,"916 Grant Ave, San Francisco, CA 94108",1,4.0,711,(415) 982-0072,0.0,1,0,0,0,1,0
+ItRA_StAZd9xxrQCozhW3A,Jollibee,"6955 Mission St, Ste 101, Daly City, CA 94014",1,3.0,703,(650) 755-4848,840.0,1,0,0,0,1,0
+humRe1SGupNdDJUxEdDmMg,Rhea's Deli & Market,"800 Valencia St, San Francisco, CA 94110",1,4.5,702,(415) 282-5255,355.71,1,0,0,0,1,0
+Q7_I2n1Fbza6uyDScaKyOw,Ambrosia Bakery,"2605 Ocean Ave, San Francisco, CA 94132",1,4.0,698,(415) 334-5305,617.14,1,0,0,1,1,0
+LPlebkRnRpmbrjz9Z8sYPg,Farley's,"1315 18th St, San Francisco, CA 94107",1,4.0,698,(415) 648-1545,660.0,1,1,1,0,1,0
+v8yKr4d-QiuyrMbpPFLJJA,D & A Cafe,"407 Clement St, San Francisco, CA 94118",1,3.0,696,(415) 668-7883,647.14,1,0,0,1,1,0
+7YxKRfOZtsuH702EkyTwtw,The Baked Bear,"303 Columbus Ave, San Francisco, CA 94133",1,4.5,691,(415) 993-2327,548.57,1,0,0,1,1,0
+eBwXYcyh_4C4xiKYCy1ygw,Mara's Italian Pastry,"503 Columbus Ave, San Francisco, CA 94133",1,3.5,682,(415) 397-9435,938.57,1,0,0,1,1,0
+yxfq9eICLD5M4Sw5Fddc0A,Yumma's Mediterranean Grill,"721 Irving St, San Francisco, CA 94122",1,3.5,682,(415) 682-0762,600.0,1,1,0,0,1,0
+U9HWtltvf_U2y1wYSOwFUA,Fresh Brew Coffee,"882 Bush St, San Francisco, CA 94108",1,4.5,677,(415) 567-0915,480.0,1,1,0,0,1,0
+cYRTXu7jknjwW7w0mEUpmA,Nizario's Pizza,"3840 Geary Blvd, San Francisco, CA 94118",1,4.0,675,(415) 752-7777,497.14,1,0,0,0,1,0
+o9KZAEgORSys5J4oqiGtEg,Taqueria El Buen Sabor,"699 Valencia St, San Francisco, CA 94110",1,4.0,673,(415) 552-8816,630.0,1,1,0,0,1,0
+54EOuXs22MK_QYVNgBL-4A,Joy's Place,"611 Post St, San Francisco, CA 94109",1,4.0,667,(415) 817-1391,685.71,1,1,0,1,1,0
+maULMTcda9y6bQlPnqcJVw,Lee's Sandwiches,"625 Larkin St, San Francisco, CA 94109",1,3.0,667,(415) 929-6888,900.0,1,0,0,0,1,0
+cV3nOiQbq0o9plia9OSXVQ,Loi's Vietnamese Restaurant,"2228 Irving St, San Francisco, CA 94122",1,3.5,666,(415) 661-5936,620.0,1,0,0,1,1,0
+P-PhLMdBTZSPC4Z_IS3i0w,Serrano's Pizza,"3274 21st St, San Francisco, CA 94110",1,3.5,661,(415) 695-1615,720.0,1,1,1,1,1,0
+YDI3cc5EoDA34vBf-aDooA,CREAM,"3106 16th St, San Francisco, CA 94103",1,3.5,641,(415) 400-4551,630.0,1,0,0,1,1,0
+VxtDQfBA3ECjTUO7CG1YXQ,Victoria Pastry,"700 Filbert St, San Francisco, CA 94133",1,4.0,641,(415) 781-2015,771.43,1,1,0,0,1,0
+pe6gWOOmCOp2lV1BDLmhiA,BAMBU,"6050 Geary Blvd, San Francisco, CA 94121",1,4.0,639,(415) 379-4683,471.43,1,1,0,1,1,0
+-WryqYvdi-P0ahpeANAhbw,Yancy's Saloon,"734 Irving St, San Francisco, CA 94122",1,3.5,626,(415) 665-6551,37.5,1,0,0,0,1,0
+lKdg2_B4v0mr3irBzeaHWA,Raavi,"533 Jackson St, San Francisco, CA 94133",1,4.0,608,(415) 693-0499,660.0,1,1,1,1,1,0
+JPL5OqxmoKGWXZxVSlYkag,Yo Yo's,"318 Pacific Ave, San Francisco, CA 94111",1,4.5,605,(415) 296-8273,360.0,1,0,0,0,1,0
+Yb7cibCAku1zztMjiGuQHw,Jane The Bakery,"1881 Geary Blvd, San Francisco, CA 94115",1,4.5,602,(415) 658-7971,600.0,1,0,0,0,1,0
+ZxanwRCgQN-akkTf8Wc2iQ,Bun Mee,"650 Market St, San Francisco, CA 94104",1,3.5,600,(415) 362-8663,540.0,1,1,0,1,1,0
+TB3Yx9vRug8lnkL-08VkCw,Eggettes,"3136 Noriega St, San Francisco, CA 94122",1,3.5,598,(415) 681-8818,420.0,1,1,0,0,1,0
+6o0GBaGjWfBkAWFU0Qb6Hw,Boba Guys,"8 Octavia St, San Francisco, CA 94102",1,4.0,587,(415) 967-2622,420.0,1,1,0,1,1,0
+0Yw-OWhZAU8BI852cx21ug,Kam Po Kitchen,"801 Broadway, San Francisco, CA 94133",1,4.0,586,(415) 982-3516,600.0,1,1,0,0,1,0
+ZvF32O9uid0dMyyQcPeYPg,Spice Kit,"405 Howard St, San Francisco, CA 94105",1,3.5,573,(415) 882-4581,300.0,1,0,0,0,1,0
+KH6MVXnoQubNevMixBnf3g,Blue Bottle Coffee - Ferry Building Arcade,"1 Ferry Building, Kiosk 4, Ste 56, San Francisco, CA 94111",1,4.0,572,(510) 653-3394,420.0,1,0,0,0,1,0
+bxm-7zZS_-yNStKmvLRbPg,Krispy Kreme,"1575 Sullivan Ave, Daly City, CA 94015",1,3.5,565,(650) 985-5615,1037.14,1,1,0,0,1,0

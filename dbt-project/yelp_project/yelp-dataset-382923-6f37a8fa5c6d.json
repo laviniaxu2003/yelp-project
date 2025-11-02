@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "yelp-dataset-382923",
+  "private_key_id": "6f37a8fa5c6d8e172f79c05dcda7baaeedfe7baf",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCvpem0TRAlwVDb\nebos3RYeoc4ASEEXwApqXVrQHd9FbT/m0Et0JWK0ArfJQhk5UUfhlfXQV05ZjtUr\ncEHo9KDWb1+JKQA5YOHyuIieqvgzYZbI3TkBnVtjdVyGkh6dH3KzaG6iWIUN2zCJ\nDBuZcNlLBKHx2yuAhVmgW558GjcbGAwJa7DRNbIh/KBS7ip5ZFpo1zygYhddYZht\nTd5Vb0mgxHGRD/GY5tam1PKdRmCUjO2SgA5yJSOEnlYX4i+d1aAqhFV9RUZv4XO+\nSv6qaYPTm2n4HFRhFQXgDm6gucUyWubS8IbJCtpfvTz0pb+3cD/tC5s7nF7qf91W\nHu5cvybnAgMBAAECggEAVdMdXvaascAEOMGBWUOL99q69ANaHvc8f51u7qrx+hP4\nOdlETROpZ2i+ka3k8k9HbrAeBLdsNrFmcouvANtrLWwNA9GPZPn0XWuSgejrTvvb\nt/j0Tlgrm+zwEWcbY03G92fLSzMyjEMyM3zBjZeI7TFtyeX8GxfNY9/wkBYlH+yu\nXfABQgqxo17yGUTjNTKmcJoezp0v4E6rtBoT9DoMgWe94bsLc/i8E9Pag55gaoEK\nC6pYEgNFCazoRTwjJb1aNGeWCT9oKVWAAe8Mu8UPlceiImvU3/adNQZ/pyRP3afW\n6Tz968uw4n+M22mhvThm3CmzI+YBayXTZN0tbFoE8QKBgQDzZMYeu4osineHRcsR\nJ7GGRmBDt/+dgkYmxqwQr+WlLgzd1Pfmxc8TJBlCuJwY38Y7K0hviyPK0dYwsev/\nGDbZb3rN1mYjtzRFnb8UXqLoutm2F7H3cRTI85iOSUIwrrtzK9D4RqN43ZeLtEEN\nwpN3y7+EVK6eQ0AxQvEqz90hEQKBgQC4vuGfc2yqIz2yQP4lI11AcMHYKTDvVlst\n1h7SrTlnqcjOgneOwnqgNP4LsmfGS0pqdtG14iNRdLW8R3CbwGUX4izlwk4GwVAo\nquF9XbRwlXihdgzwODbYohEuhH/uIaNbQugRANqhYs5IcxPqK48QUqJRgxb6HqOJ\noS6uUShIdwKBgHY/n4GO27KIE0pFPkM3Zag2yM4dtrJveGWeYDo7OvblSJr9vPMB\nZ3mFMECaMDxle4mDnc2Ta/A9wjImPuHQgdVhs+gNIdJ4T40C9rKOx9cJ8HvnRy9Q\nYSjAMH3wWZgNTETIJN56czFldxsImBJ3Ve39ry47dhqt0aIdQ83o7yYBAoGBAKoE\n+S0+E34MiqX2jC1ve01nt+2QEvngVm87hAhM5OyS4zux9AeM0T+JJVdsa3ahKa4L\nBXpG0EwRhYLtmCOujxrIypr0E8zBsVyLzpMKXpnR5T9qngOhKFB77iYKSJXFnUnK\nrDmhuJMXlFI2ndg/GB1kfv9XDhlHgyeRD53bEKCHAoGBANEduy65PGoG/wJOMftj\nqfSSkPWv9o6TI/45KayzrX4WQwIl3Z9vC8z6xYsT9vgCu2BpMifW/7f21OqIwpL7\nzDHJF32YCfVi7JpgLBwk1Blh7RZ6swx5YpWLIStayKuvcePEniYM5xwCxwagZc/3\n2Ge5PzYuQFJFRx3KP9hRijmq\n-----END PRIVATE KEY-----\n",
+  "client_email": "dbt-user@yelp-dataset-382923.iam.gserviceaccount.com",
+  "client_id": "112750901484957314328",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/dbt-user%40yelp-dataset-382923.iam.gserviceaccount.com"
+}

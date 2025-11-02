@@ -1,0 +1,101 @@
+id,name,location,price,rating,review_count,display_phone,avg_open_minutes,is_location,is_gender_neutral_restrooms,is_open_to_all,is_wheelchair_accessible,is_display_phone,is_restaurant_reservations
+lJAGnYzku5zSaLnQ_T6_GQ,Brenda's French Soul Food,"652 Polk St, San Francisco, CA 94102",2,4.0,12008,(415) 345-8100,677.14,1,1,1,1,1,0
+wGl_DyNxSv8KUtYgiuLhmA,Bi-Rite Creamery,"3692 18th St, San Francisco, CA 94110",2,4.5,10061,(415) 626-5600,540.0,1,1,1,1,1,0
+f-m7-hyFzkf0HSEeQ2s-9A,Fog Harbor Fish House,"39 Pier, Ste a - 202, San Francisco, CA 94133",2,4.5,9195,(415) 969-2010,587.14,1,0,1,1,1,1
+ri7UUYmx21AgSpRsf4-9QA,Tartine Bakery,"600 Guerrero St, San Francisco, CA 94110",2,4.0,8741,(415) 487-2600,540.0,1,1,0,1,1,0
+M0JTO3oyu6gxh1mfFjU-dA,San Tung,"1031 Irving St, San Francisco, CA 94122",2,4.0,7931,(415) 242-0828,217.5,1,0,0,0,1,0
+eYXwVR4mMAjzkJnm5wneHQ,Burma Superstar,"309 Clement St, San Francisco, CA 94118",2,4.0,7443,(415) 387-2147,210.0,1,1,0,1,1,0
+Xg-FyjVKAN70LO4u4Z1ozg,Hog Island Oyster,"1 Ferry Bldg, Shop 11, San Francisco, CA 94111",2,4.5,6901,(415) 391-7117,540.0,1,0,1,1,1,0
+mSMZJj2pFvttWLpcDmgrEA,Tony's Pizza Napoletana,"1570 Stockton St, San Francisco, CA 94133",2,4.0,6396,(415) 835-9888,600.0,1,1,0,1,1,0
+gqVl3RprESEqkIPeJH0yOg,Zazie,"941 Cole St, San Francisco, CA 94117",2,4.0,5053,(415) 564-5332,319.29,1,1,1,1,1,1
+8dUaybEPHsZMgr1iKgqgMQ,Sotto Mare,"552 Green St, San Francisco, CA 94133",2,4.5,4889,(415) 398-3181,587.14,1,0,0,1,1,0
+ka1_lat2boQwLMsOCiwGiA,R&G Lounge,"631 Kearny St, San Francisco, CA 94108",2,3.5,4863,(415) 982-7877,608.57,1,1,0,1,1,0
+_EncdQezAzcShATMFXL0dA,Tropisueño,"75 Yerba Buena Ln, San Francisco, CA 94103",2,4.0,4767,(415) 985-2264,625.71,1,1,1,1,1,0
+MvAo0hj9FXOeNL5PwBZ0fQ,Mama's On Washington Square,"1701 Stockton St, San Francisco, CA 94133",2,4.0,4661,(415) 362-6421,380.0,1,1,0,1,1,0
+-DrR38H1Abk0wCyu9XOLug,Sweet Maple,"2101 Sutter St, San Francisco, CA 94115",2,4.5,4579,(415) 655-9169,398.57,1,1,0,0,1,0
+HHtpR0RslupSQ99GIIwW5A,Marufuku Ramen,"1581 Webster St, Ste 235, San Francisco, CA 94115",2,4.5,4530,(415) 872-9786,660.0,1,0,0,1,1,0
+JARsJVKLPgs_yC3cwDnp7g,La Taqueria,"2889 Mission St, San Francisco, CA 94110",2,4.0,4510,(415) 285-7117,573.0,1,0,0,1,1,0
+yyi2GpG_p7TX7XAq_eHSZA,Boudin,"160 Jefferson St, Bistro Boudin, San Francisco, CA 94133",2,4.0,4270,(415) 351-5561,540.0,1,0,0,0,1,0
+4KfQnlcSu4bbTqnvGdGptw,Beretta,"1199 Valencia St, San Francisco, CA 94110",2,4.0,4094,(415) 695-1199,471.43,1,1,0,1,1,1
+XQLmEdXoMzOpffwoFaBtaQ,Kitchen Story,"3499 16th St, San Francisco, CA 94114",2,4.0,3957,(415) 525-4905,308.57,1,1,1,1,1,1
+C0whbbQhUMBv8X-Mmtqrcg,House of Nanking,"919 Kearny St, San Francisco, CA 94133",2,3.5,3866,(415) 421-1429,555.0,1,1,1,1,1,0
+aSeldMKv9G6_8-gV0bjwvw,The Cheesecake Factory,"251 Geary St, Union Square, San Francisco, CA 94102",2,3.0,3797,(415) 391-4444,685.71,1,0,0,0,1,1
+rwiL8C8989DlHMD88bxi3A,Gracias Madre,"2211 Mission St, San Francisco, CA 94110",2,4.0,3571,(415) 285-0205,617.14,1,0,1,1,1,0
+8kck3-K4zYKTJbJko0JlXQ,Farmhouse Kitchen Thai Cuisine,"710 Florida St, San Francisco, CA 94110",2,4.0,3562,(415) 814-2920,287.5,1,1,0,1,1,1
+r7RwvYMwxDuK3u26fHbYDA,Limón,"1001 S Van Ness Ave, San Francisco, CA 94110",2,4.0,3508,(415) 821-2134,587.14,1,1,0,1,1,1
+47OC_X6KkiDDQ4jwoCUjFg,Humphry Slocombe Ice Cream,"2790A Harrison St, San Francisco, CA 94110",2,4.0,3480,(415) 766-4431,574.29,1,1,0,1,1,0
+kOYj2sGMZnyC1lU-_Uw5fA,Cha Cha Cha,"1801 Haight St, San Francisco, CA 94117",2,4.0,3422,(415) 386-7670,600.0,1,1,1,1,1,0
+DGyoVB9PdI9_jw0CNi_OPg,Suppenküche,"525 Laguna St, San Francisco, CA 94102",2,4.0,3319,(415) 252-9289,364.29,1,1,0,0,1,1
+mydKjdG8gJOcRQ9cZwkQpQ,Ryoko's,"619 Taylor St, San Francisco, CA 94102",2,4.0,3318,(415) 775-1028,321.43,1,0,0,0,1,0
+PDhfVvcVXgBinZf5I6s1KQ,The Codmother Fish & Chips,"496 Beach St, San Francisco, CA 94133",2,4.5,3289,(415) 606-9349,400.0,1,0,0,1,1,0
+2XQm-uFcTS7oc8MFP-8olA,B Patisserie,"2821 California St, San Francisco, CA 94115",2,4.5,3285,(415) 440-1700,504.0,1,1,1,1,1,0
+ReVmLKOsB1BAp9nQAqPL3Q,Beach Chalet Brewery and Restaurant,"1000 Great Hwy, San Francisco, CA 94121",2,3.0,3280,(415) 386-8439,668.57,1,0,1,1,1,1
+-4wz0dOG3RdBNYE02l9KjA,PPQ Dungeness Island - San Francisco,"5821 Geary Blvd, San Francisco, CA 94121",2,4.0,3244,(415) 386-8266,390.0,1,1,1,1,1,1
+i09UMzccKgyLwGYKDVP28w,Surisan,"505 Beach St, San Francisco, CA 94133",2,4.5,3203,(415) 771-8449,278.57,1,0,0,1,1,1
+eI0DpD2Xx8hFlk7eAdFCqQ,Swan Oyster Depot,"1517 Polk St, San Francisco, CA 94109",2,4.0,3162,(415) 673-1101,390.0,1,0,0,1,1,0
+wxzx3duu1c0CcomzEOvfOQ,The Front Porch,"65 29th St, Ste A, San Francisco, CA 94110",2,4.0,3159,(415) 695-7800,253.12,1,1,1,1,1,1
+__I9HmtBMV4dDkEgT22V4g,Little Star Pizza - Divisadero ,"846 Divisadero St, San Francisco, CA 94117",2,4.5,3062,(415) 441-1118,282.86,1,1,1,1,1,0
+A0AziPST4T6k-V3neWFRNA,Plow,"1299 18th St, San Francisco, CA 94107",2,4.0,3058,(415) 821-7569,402.86,1,1,0,0,1,0
+0YPcBWiU-8t2kGe-DOhW5g,Tommy's Joynt,"1101 Geary Blvd, San Francisco, CA 94109",2,4.0,3030,(415) 949-0399,574.29,1,1,1,1,1,0
+wdlyeH5ug7uZpvtb-N97fQ,The Buena Vista,"2765 Hyde St, San Francisco, CA 94109",2,4.0,3015,(415) 474-5044,814.29,1,0,0,0,1,0
+W1DGoHrkx8qptuWCcWSPLA,Honey Honey Cafe and Crepery,"599 Post St, San Francisco, CA 94102",2,4.0,2957,(415) 351-2423,432.86,1,1,1,1,1,0
+qXUzHmPdbGEt5EKSdWqbmg,Gott's Roadside,"1 Ferry Building, Ste 6, San Francisco, CA 94111",2,3.5,2942,(415) 318-3423,672.86,1,0,1,1,1,0
+zjlwTVZOyCU8OzzUPEavQQ,Super Duper Burgers,"721 Market St, San Francisco, CA 94103",2,4.0,2902,(415) 407-8014,668.57,1,1,0,0,1,0
+UjjNgzBFAVXF3iVXPVjH_Q,Pancho Villa Taqueria,"3071 16th St, San Francisco, CA 94103",2,3.5,2876,(415) 864-8840,720.0,1,1,0,0,1,0
+HaAb_L9zVNLjJwrBkSf_Vw,Pier Market Seafood Restaurant,"39 Pier, San Francisco, CA 94133",2,4.0,2834,(415) 989-7437,617.14,1,0,1,1,1,1
+vzBSlQezq2GJkDeqBQxdtw,The Original Ghirardelli Ice Cream & Chocolate Shop,"900 North Point, Ste 52, San Francisco, CA 94109",2,4.0,2831,(415) 474-3938,840.0,1,0,1,1,1,0
+ey_UUXdDMUoO77QIF6SGaQ,Mensho Tokyo SF,"672 Geary St, San Francisco, CA 94102",2,4.0,2784,(415) 800-8345,317.14,1,1,1,1,1,0
+chWLsfWUJ5k8-73t9FOM9A,Limón,"524 Valencia St, San Francisco, CA 94110",2,3.5,2779,(415) 252-0918,642.86,1,1,0,1,1,1
+UXru0FThfONxJQ95oPnaBw,Zeitgeist,"199 Valencia St, San Francisco, CA 94103",2,3.5,2721,(415) 255-7505,381.43,1,1,0,0,1,0
+u30abI5AtOKAddJRxUfZTg,Colibri Mexican Bistro,"50 Moraga Ave, San Francisco, CA 94129",2,4.0,2628,(415) 678-5170,604.29,1,0,1,1,1,0
+aZ_YuxbdMB_ViExPkiXTbg,Osha Thai,"4 Embarcadero Ctr, San Francisco, CA 94111",2,3.5,2601,(415) 788-6742,290.0,1,0,1,1,1,1
+VPXezwmTETrwitrzj9BZPA,Dumpling Time,"11 Division St, San Francisco, CA 94103",2,4.0,2576,(415) 525-4797,617.14,1,1,0,1,1,0
+HECB3khkUffaD2zWCngLuw,El Techo,"2516 Mission St, San Francisco, CA 94110",2,4.0,2573,(415) 550-6970,430.0,1,1,1,1,1,1
+V496H0yYm75UcFdrmr1Zlw,Mel's Drive-In,"801 Mission St, San Francisco, CA 94103",2,3.5,2541,(415) 227-0793,702.86,1,0,0,1,1,0
+bUr4iq2mKKiBOu2HKynylg,HRD,"521A 3rd St, San Francisco, CA 94107",2,4.0,2538,(415) 543-2355,336.0,1,1,1,1,1,0
+wBvDeIMjm_bq7dfyyusAwg,Purple Kow,"3620 Balboa St, San Francisco, CA 94121",2,3.5,2522,(415) 387-9009,617.14,1,0,0,0,1,0
+WLqqZYTeo6wFXuCFtlweqA,Patxi's Pizza,"511 Hayes St, San Francisco, CA 94102",2,3.5,2505,(415) 558-9991,677.14,1,1,0,1,1,0
+aVskw5NKrs7ibAQ54E_bZw,U :Dessert Story,"3489 16th St, San Francisco, CA 94114",2,4.5,2465,(415) 796-3633,458.57,1,1,0,1,1,0
+1hMD7RQogPDWpE-p3LKjXA,Loló,"974 Valencia St, San Francisco, CA 94110",2,4.0,2461,(415) 643-5656,270.0,1,1,0,1,1,1
+sW7WYYrHEvR8yEYxautAgQ,Mission Chinese Food,"2234 Mission St, Lung Shan Restaurant, San Francisco, CA 94110",2,3.5,2413,(415) 863-2800,240.0,1,1,0,1,1,0
+TRBP1G1l8vZkjgfqdx96Cw,Pearl's Deluxe Burgers,"708 Post St, San Francisco, CA 94109",2,4.0,2399,(415) 409-6120,608.57,1,1,0,0,1,0
+aIgbg-WdNmgBb-V63RfRUg,Outerlands,"4001 Judah St, San Francisco, CA 94122",2,4.0,2388,(415) 661-6140,300.0,1,1,0,1,1,0
+IPpQnGDJVApDEM5A93txtw,Mandalay,"4348 California St, San Francisco, CA 94118",2,4.0,2370,(415) 386-3896,347.14,1,0,0,1,1,1
+8pZevgVXucZStPwUYPfAkQ,Hard Knox Cafe,"2526 3rd St, San Francisco, CA 94107",2,4.0,2368,(415) 648-3770,565.71,1,1,1,1,1,0
+vVN_oVe6jvr4PCmXg_m9CA,Hollywood Cafe,"530 North Point St, San Francisco, CA 94133",2,4.5,2367,(415) 563-3779,360.0,1,1,1,1,1,0
+bai6umLcCNy9cXql0Js2RQ,Pizzeria Delfina - Mission,"3621 18th St, San Francisco, CA 94110",2,4.0,2340,(415) 552-4055,235.71,1,1,0,0,1,0
+UTVDbZv-qiHU06sDkoel3g,Chez Maman East,"1401 18th St, San Francisco, CA 94107",2,4.5,2338,(415) 655-9542,647.14,1,1,0,0,1,0
+r19XhpINtQxhMwB0eKnmjA,Kingdom Of Dumplings,"1713 Taraval St, San Francisco, CA 94116",2,3.5,2319,(415) 566-6143,638.57,1,1,0,0,1,0
+q1Mv7oQSOorl4a9zbtl-rQ,Marugame Udon,"3251 20th Ave, Space 184, San Francisco, CA 94132",2,4.0,2313,(415) 680-1280,617.14,1,1,1,1,1,0
+g2ktKLz4rNTi8T5WUEUYuw,The Monk's Kettle,"3141 16th St, San Francisco, CA 94103",2,4.0,2303,(415) 865-9523,677.14,1,1,0,1,1,0
+jwb3vTh8rn3OsN9wlI56-Q,Papalote Mexican Grill,"3409 24th St, San Francisco, CA 94110",2,3.5,2302,(415) 970-8815,651.43,1,0,0,1,1,0
+WFgRFq_KxIs2fkYo1iD6Tg,Lers Ros,"730 Larkin St, San Francisco, CA 94109",2,4.0,2300,(415) 931-6917,300.0,1,0,0,0,1,1
+lNbKeOfCMTNkoihZHqrbrg,Blue Bottle Coffee - Mint Plaza,"66 Mint St, San Francisco, CA 94103",2,4.0,2289,(510) 653-3394,570.0,1,1,0,0,1,0
+dC_kA-R2qb-0iEmoI4VKPg,Amber India,"25 Yerba Buena Ln, San Francisco, CA 94103",2,4.0,2283,(415) 777-0500,203.57,1,0,0,1,1,0
+WOVHQYzSAdyXYOiYDTmujQ,The Bird,"115 New Montgomery St, San Francisco, CA 94105",2,4.0,2281,(415) 872-9825,655.71,1,1,0,1,1,0
+gR9DTbKCvezQlqvD7_FzPw,North India Restaurant,"123 Second St, San Francisco, CA 94105",2,4.0,2257,(415) 348-1234,788.57,1,0,0,1,1,1
+5r1Ba_v-KvyYXAuGob6QIw,Bubba Gump Shrimp,"Pier 39, San Francisco, CA 94133",2,3.0,2234,(415) 781-4867,625.71,1,0,0,0,1,0
+QxHtdBOe3Kppf8tEd2Wm6A,Great Eastern Restaurant,"649 Jackson St, San Francisco, CA 94133",2,3.5,2220,(415) 986-2500,660.0,1,1,1,1,1,1
+Su1ay8vJyKsHZKQG_eluaA,Dragon Beaux,"5700 Geary Blvd, San Francisco, CA 94121",2,4.0,2204,(415) 333-8899,248.57,1,0,0,1,1,1
+J7_-faNq_Ag9qTOlDn81Pw,Starbelly,"3583 16th St, San Francisco, CA 94114",2,4.0,2195,(415) 252-7500,642.86,1,1,1,1,1,1
+E8RJkjfdcwgtyoPMjQ_Olg,Four Barrel Coffee,"375 Valencia St, San Francisco, CA 94103",2,4.0,2180,(415) 896-4289,600.0,1,1,0,1,1,0
+3LZRfbnx8bCpHWrRDSIF9g,Sears Fine Food,"439 Powell St, San Francisco, CA 94102",2,3.5,2179,(415) 986-0700,840.0,1,0,0,1,1,0
+pKP6ikrLyM5Gtua13kVoUw,Izakaya Sozai,"1500 Irving St, San Francisco, CA 94122",2,4.0,2169,(415) 371-9721,260.0,1,1,1,1,1,0
+cx6y2D1Q77R6dEqMOvnL7g,Underdogs Tres,"1224 9th Ave, San Francisco, CA 94122",2,4.0,2161,(415) 566-8700,672.86,1,1,1,1,1,0
+g0VCHer2uE5NLOEdblZuSw,Taqueria Cancún,"2288 Mission St, San Francisco, CA 94110",2,4.0,2139,(415) 252-9560,668.57,1,1,0,0,1,0
+4_hIVof0Q8dfUBwlREOEGg,The Grove Yerba Buena,"690 Mission St, San Francisco, CA 94105",2,4.0,2124,(415) 957-0558,780.0,1,1,1,1,1,0
+SdI0uCelI4ihCwGyMLv03A,Little Skillet,"360 Ritch St, San Francisco, CA 94107",2,3.5,2121,(415) 777-2777,600.0,1,0,1,1,1,0
+1U9_ZNruMLf4EL0pMoxb_w,Arsicault Bakery,"397 Arguello Blvd, San Francisco, CA 94118",2,4.5,2104,(415) 750-9460,428.57,1,0,0,0,1,0
+yn5gA62ekL-TzKBBI_rq-A,Boba Guys,"429 Stockton St, San Francisco, CA 94108",2,4.0,2103,(415) 967-2622,497.14,1,0,0,1,1,0
+GzOumj6_QOeQByuc_0yajQ,Z & Y Restaurant,"655 Jackson St, San Francisco, CA 94133",2,3.5,2078,(415) 981-8988,240.0,1,1,1,0,1,1
+UGKNNQ6bjL-ZttHSdZISfA,Blackwood,"2150 Chestnut St, San Francisco, CA 94123",2,4.0,2059,(415) 931-9663,312.86,1,1,1,1,1,1
+6bc2FmFGzrcEvXcS2cOeeA,B Star,"127 Clement St, San Francisco, CA 94118",2,4.0,2052,(415) 933-9900,235.0,1,1,1,1,1,1
+KfrgWyMWH1HBGvoUkDYoRQ,Franciscan Crab Restaurant,"Pier 43 1/2 Fisherman's Wharf, Fisherman's Wharf, San Francisco, CA 94133",2,3.5,2050,(415) 362-7733,480.0,1,0,1,1,1,0
+3bxO8T8U96uKu2numljjsw,Pacific Catch,"1200 9th Ave, San Francisco, CA 94122",2,3.5,2039,(415) 504-6905,617.14,1,0,1,1,1,0
+Qr0dBKxCtWWUr9bJ74aWQA,Little Delhi,"83 Eddy St, San Francisco, CA 94102",2,4.0,2037,(415) 398-3173,225.0,1,0,0,0,1,0
+BI40rGhpngLNPacrjWpseQ,Dumpling Kitchen,"1935 Taraval St, San Francisco, CA 94116",2,4.0,2025,(415) 682-8938,318.0,1,1,0,0,1,0
+055dTcfz2AOAFPed_2KjEQ,Nopalito,"306 Broderick St, San Francisco, CA 94117",2,4.0,2025,(415) 437-0303,590.0,1,1,1,1,1,0
+udYo3BZ0Y3nR1iOtk58Inw,King Of Thai Noodle House,"184 O'Farrell St, San Francisco, CA 94102",2,3.5,2025,(415) 677-9991,767.14,1,0,0,1,1,0
+VzlVF1yc_BboRwwqJcvkxg,Mymy,"1500 California St, San Francisco, CA 94109",2,4.0,2019,(415) 800-7466,300.0,1,1,1,0,1,0
+voFE8DTKsTFi1Vzm_zzd0Q,Don Pistos,"510 Union St, San Francisco, CA 94133",2,4.5,2008,(415) 395-0939,293.33,1,1,1,1,1,1
+D1K_lFglA5fOYquqltYcdg,Ebisu,"1283 9th Ave, San Francisco, CA 94122",2,4.0,1985,(415) 566-1770,180.0,1,1,0,0,1,0
